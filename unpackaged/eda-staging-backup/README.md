@@ -11,7 +11,7 @@ The folder holds only what the refresh would lose and `force-app` does not alrea
 | `site/` | The site itself: `DigitalExperienceBundle` `site/Alumni1` (18 routes, 18 views, 3 theme layouts) and `content/Alumni`, `Network` Alumni, `CustomSite` Alumni, `DigitalExperienceConfig` Alumni1, `NavigationMenu` SFDC_Default_Navigation_Alumni, `Audience` Default_Alumni. `package.xml` included. | SFDX source |
 | `dependencies/` | Staging-only metadata the site uses that is **not** in `force-app`. `package.xml` included. Details below. | SFDX source (flat, no `main/default`) |
 | `staging-versions-of-repo-files/` | Staging's copy of repo-tracked files whose content differs from the repo, ignoring end-of-file newlines and `&apos;` encoding. Paths mirror `force-app/main/default/`. Reference only (see below). | SFDX source |
-| `data/` | `UST_Portal_Widget__c` (40 records) and `UST_Portal_Zone_Placement__c` (29 records), exported with `sf data export tree`. | JSON for `sf data import tree` |
+| `data/` | `UST_Portal_Widget__c` (40 records) and `UST_Portal_Zone_Placement__c` (29 records), plus the one `summit__Summit_Events_Email__c` record the event flows depend on (see restore step 7), exported with `sf data export tree`. | JSON for `sf data import tree` |
 | `cms/` | The single content item in the Alumni CMS workspace: `Login Background` image (JPEG, 2047x1370), plus its title and alt text. Metadata retrieve does not return CMS images. | binary + JSON |
 
 ### `dependencies/` detail
@@ -42,6 +42,7 @@ Do not deploy this folder wholesale. `PortalPageRegistry.cls`, `ustPageContextPi
 5. **Guest profile:** deploy `dependencies/profiles/Alumni Profile.profile-meta.xml`.
 6. **CMS image:** upload `cms/login-background.jpg` to the Alumni workspace as `Login Background`, then reselect it on the Login page background in Builder. The content key changes, so the old one in `sfdc_cms__view/login/content.json` will not resolve.
 7. **Data:** `sf data import tree --files unpackaged/eda-staging-backup/data/UST_Portal_Widget__c.json --target-org <alias>` (and the same for the zone placement file).
+   **Hard-coded Id in the event flows.** `SF_Community_Event_Creation` and `SF_Community_Event_Creation_Alumni_Event_in_a_Box_App` look up `summit__Summit_Events_Email__c` `a0odi000002gEILAA2` ("Thank you for registering", Registered). That record was created on staging under the event "Test" and is gone after the refresh. `data/summit__Summit_Events_Email__c.json` holds its fields; its `summit__Event__c` parent is not included. Recreate it under an event, then replace the Id in both flows before deploying them. The flows' other hard-coded Ids (record types, queues, profile, account) date from production and should survive the refresh, but check them.
 8. **Manual settings no deploy carries over:**
    - Assign the guest user's permission sets: `Alumni_Account_Claim_Guest`, `Alumni_Portal_Guest_User`, `Summit_Events_Registrant` (managed), `Summit_Events_Registrant_Custom`. Staging does **not** assign the repo's `Alumni_Community_Guest`; add that too if the widget zones should work for guests.
    - The reCAPTCHA secret key was **removed** from `networks/Alumni.network-meta.xml`. Re-enter it in Setup if it is used.

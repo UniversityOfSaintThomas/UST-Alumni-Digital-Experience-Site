@@ -1,0 +1,14 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "summit__Summit_Events_Email__c",
+                "referenceId": "summit__Summit_Events_Email__cRef1"
+            },
+            "summit__Action_Status__c": "Registered",
+            "summit__Email_Content_Instructions__c": "THIS IS TEXT",
+            "summit__Email_Content__c": "<p>Hi {!summit__Registrant_First_Name__c}, Thank you for registering for the {!summit__Event_Name__c} {!summit__Event_Instance_Title__c} at {!summit__Location_Address__c} {!summit__Location_Title__c}. We look forward to seeing you on {!summit__Event_Instance_Start_Date_Text__c} at {!summit__Event_Instance_Start_Date_Text__c} CST. </p><p><br></p><p>If you need to cancel for any reason please use this link: {!summit__Event_Registration_Cancel_Link__c}</p><p><br></p><p>Thank you,</p><p>{!Instance_External_Notes__c}</p><p><br></p><p><br></p>",
+            "summit__Email_Subject__c": "Thank you for registering"
+        }
+    ]
+}
