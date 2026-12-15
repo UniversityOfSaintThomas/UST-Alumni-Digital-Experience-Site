@@ -1,0 +1,19 @@
+{
+  "type" : "sfdc_cms__theme",
+  "title" : "Build Your Own (LWR)",
+  "contentBody" : {
+    "activeBrandingSetId" : "Build_Your_Own_LWR",
+    "definitionName" : "byo",
+    "layouts" : [ {
+      "layoutId" : "snaThemeLayout",
+      "layoutType" : "ServiceNotAvailable"
+    }, {
+      "layoutId" : "scopedHeaderAndFooter_1",
+      "layoutType" : "Inner"
+    }, {
+      "layoutId" : "scopedHeaderAndFooter",
+      "layoutType" : "1fxXCJqnEqPDfpRBxuuVDq4HyjzabC"
+    } ]
+  },
+  "urlName" : "build-your-own-lwr"
+}

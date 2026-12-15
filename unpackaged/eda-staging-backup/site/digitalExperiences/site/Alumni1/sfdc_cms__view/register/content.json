@@ -1,0 +1,87 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Claim Your Account",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"0670a1c6-75cb-4412-829d-2d0944820d6a\",\"columns\":[{\"UUID\":\"cb849111-50ad-46cd-bac8-798b21ff058e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p style=\"text-align: center;\"><strong style=\"color: rgb(255, 255, 255); font-size: 28px; background-color: rgb(52, 14, 81);\">﻿</strong></p><p style=\"text-align: center;\"><strong style=\"color: rgb(107, 36, 178); font-size: 28px;\">Claim Your Account</strong></p><p style=\"text-align: center;\"><br></p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "82401244-8360-4ca5-804d-11d7e5550851",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "flowName" : "{\"flowName\":\"SF_Alumni_Registration\",\"flowLabel\":\"SF - Alumni Registration\"}"
+              },
+              "definition" : "dxp_flow:flow",
+              "id" : "5f18fd3d-69f2-44d8-bf99-e970a0424739",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><strong style=\"color: rgb(107, 36, 178);\"><span class=\"ql-cursor\">﻿</span>By signing up, you agree to the University of St. Thomas alumni community </strong><a href=\"https://alumni.stthomas.edu/about/terms-of-use/index.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(0, 102, 204);\"><strong>Terms of Service</strong></a><strong style=\"color: rgb(107, 36, 178);\"> and University of St. Thomas </strong><a href=\"https://www.stthomas.edu/media/officeofgeneralcounsel/policies/OnlinePrivacyPolicy.pdf\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(0, 102, 204);\"><strong>Privacy Policy</strong></a><strong style=\"color: rgb(107, 36, 178);\">.</strong></p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "40ce27d3-9ec7-4b53-91a0-f45958c00d09",
+              "type" : "component"
+            } ],
+            "id" : "cb849111-50ad-46cd-bac8-798b21ff058e",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "0670a1c6-75cb-4412-829d-2d0944820d6a",
+          "type" : "component"
+        } ],
+        "id" : "81463e0a-8b2e-4787-ae04-40a21efc2bf3",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Claim Your Account",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "637134e0-df95-4386-8d3a-4c3bae92be34",
+          "type" : "component"
+        } ],
+        "id" : "b40f4944-7b5d-4810-b4c2-b7e3ac81ba55",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "7f499212-fb06-4b92-b5cb-df6af7c7f5d6",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "self-register"
+  },
+  "urlName" : "register"
+}

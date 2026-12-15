@@ -1,0 +1,539 @@
+{
+    "records": [
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef1"
+            },
+            "Name": "Test Widget 1",
+            "Component_Name__c": "ust_static_content",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Sort_Order__c": 2,
+            "Static_Content__c": "<h1>Summit Events</h1><p><img src=\"https://uofstthomasmn--edastaging.sandbox.my.salesforce.com/img/icon/t4v35/custom/custom73_120.png\" alt=\"\"></img></p><p><br></p><p><br></p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef2"
+            },
+            "Name": "PeopleGrove",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Link to external system - PeopleGrove/Link to St. Thomas Connect - connect with others in St. Thomas Connect  (website: Join St. Thomas Connect )",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Sort_Order__c": 0,
+            "Static_Content_Header__c": "Hello",
+            "Static_Content__c": "<p>Link to external system - PeopleGrove/Link to St. Thomas Connect - connect with others in St. Thomas Connect.</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef3"
+            },
+            "Name": "Hello World",
+            "Component_Name__c": "ust_static_content",
+            "Is_Active__c": false,
+            "Page_Context__c": "all;home",
+            "Sort_Order__c": 0,
+            "Static_Content_Header__c": "Good morning",
+            "Static_Content__c": "<p>Good morning</p>",
+            "Zone__c": "above_footer"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef4"
+            },
+            "Name": "Handshake",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Link to external system - Handshake/Link to external system - Job Listings – Handshake or connection to career services – just a link – St. Thomas Connect. (career website: Career Resources )",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Sort_Order__c": 7,
+            "Static_Content__c": "<p>Link to external system - Handshake/Link to external system - Job Listings – Handshake or connection to career services – just a link – St. Thomas Connect. (career website: Career Resources )</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef5"
+            },
+            "Name": "Athletics Ticketing",
+            "Component_Name__c": "ust_static_content",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Link to external system - Athletics Ticketing (Paceolen?)</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef6"
+            },
+            "Name": "Donations",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Link to external system - donations; Give button – with seasonal impact story telling based on college/school especially around Tommie Give Day.    Can show how past given has impacted in real world…",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Link to external system - donations; Give button – with seasonal impact story telling based on college/school especially around Tommie Give Day.  Can show how past given has impacted in real world… </p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef7"
+            },
+            "Name": "Transcript",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Link to request a transcript (website: Transcript Request )",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Link to request a transcript (website: Transcript Request )</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef8"
+            },
+            "Name": "Bookstore",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Link to Bookstore online sales – customize options – maybe a link.",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Link to Bookstore online sales – customize options – maybe a link.</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef9"
+            },
+            "Name": "Parents of current students",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Link for Parents of current students – CampusESP link (website: Information for Parents & Families )",
+            "Filter_St_Thomas_Connection__c": "Parent",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Link for Parents of current students – CampusESP link (website: Information for Parents &amp; Families )</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef10"
+            },
+            "Name": "Refer a Student",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Refer a Student",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Refer a Student</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef11"
+            },
+            "Name": "Mentor a Student",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Mentor a Student",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Mentor a Student</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef12"
+            },
+            "Name": "Hire a Tommie",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Hire a Tommie",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Hire a Tommie</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef13"
+            },
+            "Name": "Volunteer with St. Thomas",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Volunteer with St. Thomas",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Volunteer with St. Thomas</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef14"
+            },
+            "Name": "Make a Gift",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Make a Gift",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Sort_Order__c": 1,
+            "Static_Content__c": "<p><strong style=\"font-size: 18px;\">Make a Gift </strong></p><p><br></p><p>Testing on how this shows up on the home page.</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef15"
+            },
+            "Name": "Career Resources",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Career Resources",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Career Resources</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef16"
+            },
+            "Name": "Continuing Education",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Continuing Education",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Continuing Education</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef17"
+            },
+            "Name": "Executive Education ",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Executive Education ",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Executive Education </p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef18"
+            },
+            "Name": "Faith & Spirituality",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Faith & Spirituality",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Faith &amp; Spirituality</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef19"
+            },
+            "Name": "Financial Wellness",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Financial Wellness",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Financial Wellness</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef20"
+            },
+            "Name": "Request a Transcript",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Request a Transcript",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Request a Transcript</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef21"
+            },
+            "Name": "Join St. Thomas Connect",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Join St. Thomas Connect",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Join St. Thomas Connect</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef22"
+            },
+            "Name": "Corporate Alumni Groups",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Corporate Alumni Groups",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Corporate Alumni Groups</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef23"
+            },
+            "Name": "Social Media Directory",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Social Media Directory",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Social Media Directory</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef24"
+            },
+            "Name": "About the Tommie Network",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "About the Tommie Network",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>About the Tommie Network</p>",
+            "Zone__c": "body",
+            "Hero_Image_URL__c": "https://stthomas-salesforce-directory-images-prod.s3.us-east-1.amazonaws.com/74d7026823c7cf95897994130a35f50f-hero.png",
+            "Hero_Mobile_Image_URL__c": "https://stthomas-salesforce-directory-images-prod.s3.us-east-1.amazonaws.com/74d7026823c7cf95897994130a35f50f-hero-mobile.png"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef25"
+            },
+            "Name": "Alumni Awards",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Alumni Awards",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Alumni Awards</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef26"
+            },
+            "Name": "Athletics Hall of Fame",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Athletics Hall of Fame",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Athletics Hall of Fame</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef27"
+            },
+            "Name": "Engagement Board",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Engagement Board",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Engagement Board</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef28"
+            },
+            "Name": "Alumni Surveys",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Alumni Surveys",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Alumni Surveys</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef29"
+            },
+            "Name": "Contact the Alumni Team",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Contact the Alumni Team",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Contact the Alumni Team</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef30"
+            },
+            "Name": "Alumni Stories",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Alumni Stories",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Sort_Order__c": 1,
+            "Static_Content_Header__c": "Alumni Stories",
+            "Static_Content__c": "<p>Alumni Stories</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef31"
+            },
+            "Name": "Alumni Newsletter",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Alumni Newsletter",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Alumni Newsletter</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef32"
+            },
+            "Name": "St. Thomas Magazine",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "St. Thomas Magazine",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>St. Thomas Magazine</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef33"
+            },
+            "Name": "St. Thomas Newsroom",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "St. Thomas Newsroom",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>St. Thomas Newsroom</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef34"
+            },
+            "Name": "Athletics News",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Athletics News",
+            "Is_Active__c": false,
+            "Page_Context__c": "home",
+            "Static_Content__c": "<p>Athletics News</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef35"
+            },
+            "Name": "Signature Events",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Signature Events",
+            "Is_Active__c": false,
+            "Page_Context__c": "home;events;news",
+            "Static_Content__c": "<p>Signature Events</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef36"
+            },
+            "Name": "Finding Forward",
+            "Component_Name__c": "ust_hero_banner",
+            "Description__c": "Finding Forward",
+            "Is_Active__c": true,
+            "Page_Context__c": "home;events;news",
+            "Static_Content_Header__c": "Finding Forward Speaker Series",
+            "Static_Content__c": "<p>Explore timely, thought-provoking conversations that break through polarization and move us toward shared understanding - one topic at a time.</p>",
+            "Zone__c": "banner",
+            "Buttons_JSON__c": "{\"version\":1,\"buttons\":[{\"id\":\"b0sao1jch\",\"label\":\"Finding Forward Events\",\"type\":\"external\",\"url\":\"https://www.stthomas.edu/events/finding-forward/\",\"newTab\":true,\"style\":\"brand\",\"align\":\"left\",\"icon\":\"\"}]}",
+            "Hero_Alt_Text__c": "Visher and guest speaker in chapel",
+            "Hero_Image_URL__c": "https://stthomas-salesforce-directory-images-prod.s3.us-east-1.amazonaws.com/58bf2fbd1003d4a3098677f3ee905074-hero.png",
+            "Hero_Layout__c": "split",
+            "Hero_Mobile_Image_URL__c": "https://stthomas-salesforce-directory-images-prod.s3.us-east-1.amazonaws.com/58bf2fbd1003d4a3098677f3ee905074-hero-mobile.png"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef37"
+            },
+            "Name": "Athletics Fan Events",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Athletics Fan Events",
+            "Is_Active__c": false,
+            "Page_Context__c": "home;events;news",
+            "Static_Content__c": "<p>Athletics Fan Events</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef38"
+            },
+            "Name": "Homecoming",
+            "Component_Name__c": "ust_static_content",
+            "Description__c": "Homecoming",
+            "Is_Active__c": false,
+            "Page_Context__c": "home;events;news",
+            "Static_Content__c": "<p>Homecoming</p>",
+            "Zone__c": "body"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef39"
+            },
+            "Name": "Tommies Forever",
+            "Component_Name__c": "ust_static_content",
+            "Is_Active__c": true,
+            "Page_Context__c": "home",
+            "Sort_Order__c": 1,
+            "Static_Content__c": "<h1><span style=\"color: rgb(27, 27, 27);\">Support Future Tommies: Give Back to St. Thomas</span></h1><p><img src=\"https://uofstthomasmn--edastaging.sandbox.file.force.com/servlet/rtaImage?eid=a7Xdi000000Ehl3&amp;feoid=00Ndi00000NN4sV&amp;refid=0EMdi000001hD1R\" alt=\"Screenshot 2026-10-06 101522.png\"></img></p><p><span style=\"font-size: 16px; font-family: lato, sans-serif; color: rgb(0, 0, 0);\">Tommie alumni support and strengthen our shared mission and community through the five T&#39;s of philanthropy – time, talent, testimony, ties and treasure. We&#39;re grateful for the many ways alumni engage with the university. </span></p>",
+            "Zone__c": "sidebar"
+        },
+        {
+            "attributes": {
+                "type": "UST_Portal_Widget__c",
+                "referenceId": "UST_Portal_Widget__cRef40"
+            },
+            "Name": "Welcome to Alumni Portal",
+            "Component_Name__c": "ust_static_content",
+            "Is_Active__c": true,
+            "Page_Context__c": "home",
+            "Sort_Order__c": 1,
+            "Static_Content__c": "<p style=\"text-align: center;\"><strong style=\"font-size: 36px;\">Welcome to the Alumni Portal</strong></p>",
+            "Zone__c": "banner"
+        }
+    ]
+}

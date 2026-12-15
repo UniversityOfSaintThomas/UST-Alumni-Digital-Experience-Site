@@ -1,0 +1,82 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Alumni Event Listings",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"437df144-e4fd-42e2-b956-c1528cd6e17b\",\"columns\":[{\"UUID\":\"57756f04-28d6-4eba-8698-a866fa9bb587\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"6\",\"seedComponents\":[]},{\"UUID\":\"bf75a4f1-5f6a-444f-b395-0bec322e971b\",\"columnName\":\"Column 2\",\"columnKey\":\"c0d22\",\"columnWidth\":\"6\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:alumniMyEventRegistrations",
+              "id" : "107c8e1f-426e-45f2-8a4d-bc92ba6ec0bc",
+              "type" : "component"
+            }, {
+              "attributes" : { },
+              "definition" : "c:alumniEventListings",
+              "id" : "ba7d731c-aa67-4886-bfdd-bd6ae8b66823",
+              "type" : "component"
+            }, {
+              "attributes" : { },
+              "definition" : "c:alumniMyUpcomingEvents",
+              "id" : "359be2fe-0dce-4f62-856d-5bbaf1f0f60c",
+              "type" : "component"
+            } ],
+            "id" : "57756f04-28d6-4eba-8698-a866fa9bb587",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "id" : "bf75a4f1-5f6a-444f-b395-0bec322e971b",
+            "name" : "c0d22",
+            "title" : "Column 2",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "437df144-e4fd-42e2-b956-c1528cd6e17b",
+          "type" : "component"
+        } ],
+        "id" : "8fd6dab2-6b48-4354-a9c7-4eee5c948b93",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Alumni Event Listings",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "bdf41628-88a8-4655-8b9c-e9d803df00f5",
+          "type" : "component"
+        } ],
+        "id" : "a6a76f8a-2291-4d42-b33e-ff9e64b1c0e8",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "7fc38101-1de5-431c-82d9-5e10a8678469",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "1fxXCJqnEqPDfpRBxuuVDq4HyjzabC",
+    "viewType" : "custom-alumni-event-listings"
+  },
+  "urlName" : "alumni-event-listings"
+}

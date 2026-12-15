@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Broadcasts which alumnus (Contact Id) is selected for viewing on the Alumni Connections page. Published by list widgets on row click; subscribed to by ustAlumniConnectionProfile. In-memory only, never reflected in the page URL.</description>
+    <isExposed>true</isExposed>
+    <lightningMessageFields>
+        <description>The Salesforce Id of the Contact whose connected profile should be displayed.</description>
+        <fieldName>contactId</fieldName>
+    </lightningMessageFields>
+    <masterLabel>Alumni Selection</masterLabel>
+</LightningMessageChannel>

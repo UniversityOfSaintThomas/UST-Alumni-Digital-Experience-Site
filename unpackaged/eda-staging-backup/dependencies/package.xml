@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>AlumniMyEventRegistrationsController</members>
+        <members>AlumniMyUpcomingEventsController</members>
+        <members>LightningForgotPasswordController</members>
+        <members>LightningForgotPasswordControllerTest</members>
+        <members>LightningLoginFormController</members>
+        <members>LightningLoginFormControllerTest</members>
+        <members>LightningSelfRegisterController</members>
+        <members>LightningSelfRegisterControllerTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>forgotPassword</members>
+        <members>loginForm</members>
+        <members>selfRegister</members>
+        <members>setExpId</members>
+        <members>setStartUrl</members>
+        <name>AuraDefinitionBundle</name>
+    </types>
+    <types>
+        <members>CapriocornTempateAssets</members>
+        <members>USTTemplateTypeKit</members>
+        <members>USTTemplateTypeKit2</members>
+        <members>UST_AWS_S3</members>
+        <members>UST_Qualtricx</members>
+        <name>CspTrustedSite</name>
+    </types>
+    <types>
+        <members>summit__Summit_Events_Instance__c.Days_Until_Event_Instance__c</members>
+        <members>summit__Summit_Events__c.Academic_Major_s__c</members>
+        <members>summit__Summit_Events__c.Athletic_Affiliation_s__c</members>
+        <members>summit__Summit_Events__c.Class_Year__c</members>
+        <members>summit__Summit_Events__c.College__c</members>
+        <members>summit__Summit_Events__c.Content_Sender_Keys__c</members>
+        <members>summit__Summit_Events__c.Degree_Level_s__c</members>
+        <members>summit__Summit_Events__c.Event_Location_Type_s__c</members>
+        <members>summit__Summit_Events__c.Geo_Locations__c</members>
+        <members>summit__Summit_Events__c.St_Thomas_Connection__c</members>
+        <members>summit__Summit_Events__c.Volunteer_Status__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Summit_Events_Record_Page1</members>
+        <name>FlexiPage</name>
+    </types>
+    <types>
+        <members>SF_Alumni_Registration</members>
+        <members>SF_Business_Directory</members>
+        <members>SF_Community_Event_Creation</members>
+        <members>SF_Community_Event_Creation_Alumni_Event_in_a_Box_App</members>
+        <members>SF_LawyersearchFiltered</members>
+        <members>SF_Summit_Events_Review_by_Owner</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Alumni_Directory__c-Alumni Directory Layout</members>
+        <members>Alumni_Favorite__c-Alumni Favorite Layout</members>
+        <members>Professional_Directory__c-Professional Directory Layout</members>
+        <members>UST_Portal_Widget_Item__c-Portal Widget Item Layout</members>
+        <members>UST_Portal_Zone_Placement__c-UST Portal Zone Placement Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>alumniEventListings</members>
+        <members>alumniMyEventRegistrations</members>
+        <members>alumniMyUpcomingEvents</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>Alumni_Account_Claim_Guest</members>
+        <members>Alumni_Community_User</members>
+        <members>Alumni_Portal_Guest_User</members>
+        <members>Summit_Events_Registrant_Custom</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Alumni Community User</members>
+        <members>Alumni Profile</members>
+        <name>Profile</name>
+    </types>
+    <types>
+        <members>summit__Summit_Events__c.Community_Created</members>
+        <name>RecordType</name>
+    </types>
+    <types>
+        <members>Alumni_Favorite__c</members>
+        <members>UST_Portal_Zone_Placement__c</members>
+        <name>SharingRules</name>
+    </types>
+    <version>68.0</version>
+</Package>

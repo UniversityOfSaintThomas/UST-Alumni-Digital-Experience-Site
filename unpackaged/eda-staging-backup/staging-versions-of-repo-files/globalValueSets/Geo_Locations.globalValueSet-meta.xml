@@ -1,0 +1,4471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Aberdeen, SD</fullName>
+        <default>false</default>
+        <label>Aberdeen, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Abilene, TX</fullName>
+        <default>false</default>
+        <label>Abilene, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Adrian, MI</fullName>
+        <default>false</default>
+        <label>Adrian, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Akron, OH</fullName>
+        <default>false</default>
+        <label>Akron, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Alamogordo, NM</fullName>
+        <default>false</default>
+        <label>Alamogordo, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Albany, OR</fullName>
+        <default>false</default>
+        <label>Albany, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Albany-Schenectady-Troy, NY</fullName>
+        <default>false</default>
+        <label>Albany-Schenectady-Troy, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Albert Lea, MN</fullName>
+        <default>false</default>
+        <label>Albert Lea, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Albertville, AL</fullName>
+        <default>false</default>
+        <label>Albertville, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Albuquerque, NM</fullName>
+        <default>false</default>
+        <label>Albuquerque, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Alexandria, LA</fullName>
+        <default>false</default>
+        <label>Alexandria, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Alexandria, MN</fullName>
+        <default>false</default>
+        <label>Alexandria, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Alice, TX</fullName>
+        <default>false</default>
+        <label>Alice, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Allentown-Bethlehem-Easton, PA-NJ</fullName>
+        <default>false</default>
+        <label>Allentown-Bethlehem-Easton, PA-NJ</label>
+    </customValue>
+    <customValue>
+        <fullName>Alma, MI</fullName>
+        <default>false</default>
+        <label>Alma, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Altus, OK</fullName>
+        <default>false</default>
+        <label>Altus, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Amarillo, TX</fullName>
+        <default>false</default>
+        <label>Amarillo, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Ames, IA</fullName>
+        <default>false</default>
+        <label>Ames, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Anchorage, AK</fullName>
+        <default>false</default>
+        <label>Anchorage, AK</label>
+    </customValue>
+    <customValue>
+        <fullName>Angola, IN</fullName>
+        <default>false</default>
+        <label>Angola, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Ann Arbor, MI</fullName>
+        <default>false</default>
+        <label>Ann Arbor, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Appleton, WI</fullName>
+        <default>false</default>
+        <label>Appleton, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Arcadia, FL</fullName>
+        <default>false</default>
+        <label>Arcadia, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Asheville, NC</fullName>
+        <default>false</default>
+        <label>Asheville, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Ashland, OH</fullName>
+        <default>false</default>
+        <label>Ashland, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Astoria, OR</fullName>
+        <default>false</default>
+        <label>Astoria, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Atchison, KS</fullName>
+        <default>false</default>
+        <label>Atchison, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Athens, OH</fullName>
+        <default>false</default>
+        <label>Athens, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Athens, TN</fullName>
+        <default>false</default>
+        <label>Athens, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Athens, TX</fullName>
+        <default>false</default>
+        <label>Athens, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Athens-Clarke County, GA</fullName>
+        <default>false</default>
+        <label>Athens-Clarke County, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Atlanta-Sandy Springs-Roswell, GA</fullName>
+        <default>false</default>
+        <label>Atlanta-Sandy Springs-Roswell, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Atlantic City-Hammonton, NJ</fullName>
+        <default>false</default>
+        <label>Atlantic City-Hammonton, NJ</label>
+    </customValue>
+    <customValue>
+        <fullName>Auburn-Opelika, AL</fullName>
+        <default>false</default>
+        <label>Auburn-Opelika, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Augusta-Richmond County, GA-SC</fullName>
+        <default>false</default>
+        <label>Augusta-Richmond County, GA-SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Augusta-Waterville, ME</fullName>
+        <default>false</default>
+        <label>Augusta-Waterville, ME</label>
+    </customValue>
+    <customValue>
+        <fullName>Austin, MN</fullName>
+        <default>false</default>
+        <label>Austin, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Austin-Round Rock, TX</fullName>
+        <default>false</default>
+        <label>Austin-Round Rock, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Bakersfield, CA</fullName>
+        <default>false</default>
+        <label>Bakersfield, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Baltimore-Columbia-Towson, MD</fullName>
+        <default>false</default>
+        <label>Baltimore-Columbia-Towson, MD</label>
+    </customValue>
+    <customValue>
+        <fullName>Bangor, ME</fullName>
+        <default>false</default>
+        <label>Bangor, ME</label>
+    </customValue>
+    <customValue>
+        <fullName>Baraboo, WI</fullName>
+        <default>false</default>
+        <label>Baraboo, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Bardstown, KY</fullName>
+        <default>false</default>
+        <label>Bardstown, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Barnstable Town, MA</fullName>
+        <default>false</default>
+        <label>Barnstable Town, MA</label>
+    </customValue>
+    <customValue>
+        <fullName>Barre, VT</fullName>
+        <default>false</default>
+        <label>Barre, VT</label>
+    </customValue>
+    <customValue>
+        <fullName>Bartlesville, OK</fullName>
+        <default>false</default>
+        <label>Bartlesville, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Batavia, NY</fullName>
+        <default>false</default>
+        <label>Batavia, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Baton Rouge, LA</fullName>
+        <default>false</default>
+        <label>Baton Rouge, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Battle Creek, MI</fullName>
+        <default>false</default>
+        <label>Battle Creek, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Bay City, MI</fullName>
+        <default>false</default>
+        <label>Bay City, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Beaumont-Port Arthur, TX</fullName>
+        <default>false</default>
+        <label>Beaumont-Port Arthur, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Beaver Dam, WI</fullName>
+        <default>false</default>
+        <label>Beaver Dam, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Bellingham, WA</fullName>
+        <default>false</default>
+        <label>Bellingham, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Bemidji, MN</fullName>
+        <default>false</default>
+        <label>Bemidji, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Bend-Redmond, OR</fullName>
+        <default>false</default>
+        <label>Bend-Redmond, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Bennington, VT</fullName>
+        <default>false</default>
+        <label>Bennington, VT</label>
+    </customValue>
+    <customValue>
+        <fullName>Berlin, NH-VT</fullName>
+        <default>false</default>
+        <label>Berlin, NH-VT</label>
+    </customValue>
+    <customValue>
+        <fullName>Big Rapids, MI</fullName>
+        <default>false</default>
+        <label>Big Rapids, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Big Stone Gap, VA</fullName>
+        <default>false</default>
+        <label>Big Stone Gap, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Billings, MT</fullName>
+        <default>false</default>
+        <label>Billings, MT</label>
+    </customValue>
+    <customValue>
+        <fullName>Binghamton, NY</fullName>
+        <default>false</default>
+        <label>Binghamton, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Birmingham-Hoover, AL</fullName>
+        <default>false</default>
+        <label>Birmingham-Hoover, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Bismarck, ND</fullName>
+        <default>false</default>
+        <label>Bismarck, ND</label>
+    </customValue>
+    <customValue>
+        <fullName>Blackfoot, ID</fullName>
+        <default>false</default>
+        <label>Blackfoot, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Blacksburg-Christiansburg-Radford, VA</fullName>
+        <default>false</default>
+        <label>Blacksburg-Christiansburg-Radford, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Bloomington, IL</fullName>
+        <default>false</default>
+        <label>Bloomington, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Bloomington, IN</fullName>
+        <default>false</default>
+        <label>Bloomington, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Bloomsburg-Berwick, PA</fullName>
+        <default>false</default>
+        <label>Bloomsburg-Berwick, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Bluefield, WV-VA</fullName>
+        <default>false</default>
+        <label>Bluefield, WV-VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Boise City, ID</fullName>
+        <default>false</default>
+        <label>Boise City, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Boone, IA</fullName>
+        <default>false</default>
+        <label>Boone, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Boone, NC</fullName>
+        <default>false</default>
+        <label>Boone, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Boston-Cambridge-Newton, MA-NH</fullName>
+        <default>false</default>
+        <label>Boston-Cambridge-Newton, MA-NH</label>
+    </customValue>
+    <customValue>
+        <fullName>Boulder, CO</fullName>
+        <default>false</default>
+        <label>Boulder, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Bowling Green, KY</fullName>
+        <default>false</default>
+        <label>Bowling Green, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Bozeman, MT</fullName>
+        <default>false</default>
+        <label>Bozeman, MT</label>
+    </customValue>
+    <customValue>
+        <fullName>Brainerd, MN</fullName>
+        <default>false</default>
+        <label>Brainerd, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Branson, MO</fullName>
+        <default>false</default>
+        <label>Branson, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Breckenridge, CO</fullName>
+        <default>false</default>
+        <label>Breckenridge, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Bremerton-Silverdale, WA</fullName>
+        <default>false</default>
+        <label>Bremerton-Silverdale, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Brenham, TX</fullName>
+        <default>false</default>
+        <label>Brenham, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Brevard, NC</fullName>
+        <default>false</default>
+        <label>Brevard, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Bridgeport-Stamford-Norwalk, CT</fullName>
+        <default>false</default>
+        <label>Bridgeport-Stamford-Norwalk, CT</label>
+    </customValue>
+    <customValue>
+        <fullName>Brookhaven, MS</fullName>
+        <default>false</default>
+        <label>Brookhaven, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Brookings, OR</fullName>
+        <default>false</default>
+        <label>Brookings, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Brookings, SD</fullName>
+        <default>false</default>
+        <label>Brookings, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Brownsville-Harlingen, TX</fullName>
+        <default>false</default>
+        <label>Brownsville-Harlingen, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Brunswick, GA</fullName>
+        <default>false</default>
+        <label>Brunswick, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Buffalo-Cheektowaga-Niagara Falls, NY</fullName>
+        <default>false</default>
+        <label>Buffalo-Cheektowaga-Niagara Falls, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Burlington, IA-IL</fullName>
+        <default>false</default>
+        <label>Burlington, IA-IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Burlington, NC</fullName>
+        <default>false</default>
+        <label>Burlington, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Burlington-South Burlington, VT</fullName>
+        <default>false</default>
+        <label>Burlington-South Burlington, VT</label>
+    </customValue>
+    <customValue>
+        <fullName>Butte-Silver Bow, MT</fullName>
+        <default>false</default>
+        <label>Butte-Silver Bow, MT</label>
+    </customValue>
+    <customValue>
+        <fullName>Cadillac, MI</fullName>
+        <default>false</default>
+        <label>Cadillac, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Calhoun, GA</fullName>
+        <default>false</default>
+        <label>Calhoun, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>California-Lexington Park, MD</fullName>
+        <default>false</default>
+        <label>California-Lexington Park, MD</label>
+    </customValue>
+    <customValue>
+        <fullName>Campbellsville, KY</fullName>
+        <default>false</default>
+        <label>Campbellsville, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Cañon City, CO</fullName>
+        <default>false</default>
+        <label>Cañon City, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Canton-Massillon, OH</fullName>
+        <default>false</default>
+        <label>Canton-Massillon, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Cape Coral-Fort Myers, FL</fullName>
+        <default>false</default>
+        <label>Cape Coral-Fort Myers, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Cape Girardeau, MO-IL</fullName>
+        <default>false</default>
+        <label>Cape Girardeau, MO-IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Carbondale-Marion, IL</fullName>
+        <default>false</default>
+        <label>Carbondale-Marion, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Carson City, NV</fullName>
+        <default>false</default>
+        <label>Carson City, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>Casper, WY</fullName>
+        <default>false</default>
+        <label>Casper, WY</label>
+    </customValue>
+    <customValue>
+        <fullName>Cedar City, UT</fullName>
+        <default>false</default>
+        <label>Cedar City, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>Cedar Rapids, IA</fullName>
+        <default>false</default>
+        <label>Cedar Rapids, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Cedartown, GA</fullName>
+        <default>false</default>
+        <label>Cedartown, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Centralia, IL</fullName>
+        <default>false</default>
+        <label>Centralia, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Centralia, WA</fullName>
+        <default>false</default>
+        <label>Centralia, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Champaign-Urbana, IL</fullName>
+        <default>false</default>
+        <label>Champaign-Urbana, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Charleston, WV</fullName>
+        <default>false</default>
+        <label>Charleston, WV</label>
+    </customValue>
+    <customValue>
+        <fullName>Charleston-Mattoon, IL</fullName>
+        <default>false</default>
+        <label>Charleston-Mattoon, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Charleston-North Charleston, SC</fullName>
+        <default>false</default>
+        <label>Charleston-North Charleston, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Charlotte-Concord-Gastonia, NC-SC</fullName>
+        <default>false</default>
+        <label>Charlotte-Concord-Gastonia, NC-SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Charlottesville, VA</fullName>
+        <default>false</default>
+        <label>Charlottesville, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Chattanooga, TN-GA</fullName>
+        <default>false</default>
+        <label>Chattanooga, TN-GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Cheyenne, WY</fullName>
+        <default>false</default>
+        <label>Cheyenne, WY</label>
+    </customValue>
+    <customValue>
+        <fullName>Chicago-Naperville-Elgin, IL-IN-WI</fullName>
+        <default>false</default>
+        <label>Chicago-Naperville-Elgin, IL-IN-WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Chico, CA</fullName>
+        <default>false</default>
+        <label>Chico, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Chillicothe, OH</fullName>
+        <default>false</default>
+        <label>Chillicothe, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Cincinnati, OH-KY-IN</fullName>
+        <default>false</default>
+        <label>Cincinnati, OH-KY-IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Claremont-Lebanon, NH-VT</fullName>
+        <default>false</default>
+        <label>Claremont-Lebanon, NH-VT</label>
+    </customValue>
+    <customValue>
+        <fullName>Clarksville, TN-KY</fullName>
+        <default>false</default>
+        <label>Clarksville, TN-KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Cleveland, TN</fullName>
+        <default>false</default>
+        <label>Cleveland, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Cleveland-Elyria, OH</fullName>
+        <default>false</default>
+        <label>Cleveland-Elyria, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Clinton, IA</fullName>
+        <default>false</default>
+        <label>Clinton, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Clovis, NM</fullName>
+        <default>false</default>
+        <label>Clovis, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Coeur d&apos;Alene, ID</fullName>
+        <default>false</default>
+        <label>Coeur d&apos;Alene, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Coffeyville, KS</fullName>
+        <default>false</default>
+        <label>Coffeyville, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>College Station-Bryan, TX</fullName>
+        <default>false</default>
+        <label>College Station-Bryan, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Colorado Springs, CO</fullName>
+        <default>false</default>
+        <label>Colorado Springs, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbia, MO</fullName>
+        <default>false</default>
+        <label>Columbia, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbia, SC</fullName>
+        <default>false</default>
+        <label>Columbia, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbus, GA-AL</fullName>
+        <default>false</default>
+        <label>Columbus, GA-AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbus, IN</fullName>
+        <default>false</default>
+        <label>Columbus, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbus, MS</fullName>
+        <default>false</default>
+        <label>Columbus, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbus, NE</fullName>
+        <default>false</default>
+        <label>Columbus, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbus, OH</fullName>
+        <default>false</default>
+        <label>Columbus, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Concord, NH</fullName>
+        <default>false</default>
+        <label>Concord, NH</label>
+    </customValue>
+    <customValue>
+        <fullName>Connersville, IN</fullName>
+        <default>false</default>
+        <label>Connersville, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Cookeville, TN</fullName>
+        <default>false</default>
+        <label>Cookeville, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Coos Bay, OR</fullName>
+        <default>false</default>
+        <label>Coos Bay, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Cornelia, GA</fullName>
+        <default>false</default>
+        <label>Cornelia, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Corning, NY</fullName>
+        <default>false</default>
+        <label>Corning, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Corpus Christi, TX</fullName>
+        <default>false</default>
+        <label>Corpus Christi, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Cortland, NY</fullName>
+        <default>false</default>
+        <label>Cortland, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Corvallis, OR</fullName>
+        <default>false</default>
+        <label>Corvallis, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Coshocton, OH</fullName>
+        <default>false</default>
+        <label>Coshocton, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Crawfordsville, IN</fullName>
+        <default>false</default>
+        <label>Crawfordsville, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Crestview-Fort Walton Beach-Destin, FL</fullName>
+        <default>false</default>
+        <label>Crestview-Fort Walton Beach-Destin, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Crossville, TN</fullName>
+        <default>false</default>
+        <label>Crossville, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Cullman, AL</fullName>
+        <default>false</default>
+        <label>Cullman, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Cullowhee, NC</fullName>
+        <default>false</default>
+        <label>Cullowhee, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Dallas-Fort Worth-Arlington, TX</fullName>
+        <default>false</default>
+        <label>Dallas-Fort Worth-Arlington, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Dalton, GA</fullName>
+        <default>false</default>
+        <label>Dalton, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Danville, IL</fullName>
+        <default>false</default>
+        <label>Danville, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Daphne-Fairhope-Foley, AL</fullName>
+        <default>false</default>
+        <label>Daphne-Fairhope-Foley, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Davenport-Moline-Rock Island, IA-IL</fullName>
+        <default>false</default>
+        <label>Davenport-Moline-Rock Island, IA-IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Dayton, OH</fullName>
+        <default>false</default>
+        <label>Dayton, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Decatur, AL</fullName>
+        <default>false</default>
+        <label>Decatur, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Decatur, IL</fullName>
+        <default>false</default>
+        <label>Decatur, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Del Rio, TX</fullName>
+        <default>false</default>
+        <label>Del Rio, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Deltona-Daytona Beach-Ormond Beach, FL</fullName>
+        <default>false</default>
+        <label>Deltona-Daytona Beach-Ormond Beach, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Deming, NM</fullName>
+        <default>false</default>
+        <label>Deming, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Denver-Aurora-Lakewood, CO</fullName>
+        <default>false</default>
+        <label>Denver-Aurora-Lakewood, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>DeRidder, LA</fullName>
+        <default>false</default>
+        <label>DeRidder, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Des Moines-West Des Moines, IA</fullName>
+        <default>false</default>
+        <label>Des Moines-West Des Moines, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Detroit-Warren-Dearborn, MI</fullName>
+        <default>false</default>
+        <label>Detroit-Warren-Dearborn, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Dickinson, ND</fullName>
+        <default>false</default>
+        <label>Dickinson, ND</label>
+    </customValue>
+    <customValue>
+        <fullName>Dixon, IL</fullName>
+        <default>false</default>
+        <label>Dixon, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Dothan, AL</fullName>
+        <default>false</default>
+        <label>Dothan, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Dover, DE</fullName>
+        <default>false</default>
+        <label>Dover, DE</label>
+    </customValue>
+    <customValue>
+        <fullName>Dubuque, IA</fullName>
+        <default>false</default>
+        <label>Dubuque, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Duluth, MN-WI</fullName>
+        <default>false</default>
+        <label>Duluth, MN-WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Duncan, OK</fullName>
+        <default>false</default>
+        <label>Duncan, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Durango, CO</fullName>
+        <default>false</default>
+        <label>Durango, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Durham-Chapel Hill, NC</fullName>
+        <default>false</default>
+        <label>Durham-Chapel Hill, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Easton, MD</fullName>
+        <default>false</default>
+        <label>Easton, MD</label>
+    </customValue>
+    <customValue>
+        <fullName>East Stroudsburg, PA</fullName>
+        <default>false</default>
+        <label>East Stroudsburg, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Eau Claire, WI</fullName>
+        <default>false</default>
+        <label>Eau Claire, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Edwards, CO</fullName>
+        <default>false</default>
+        <label>Edwards, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Effingham, IL</fullName>
+        <default>false</default>
+        <label>Effingham, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Elizabeth City, NC</fullName>
+        <default>false</default>
+        <label>Elizabeth City, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Elizabethtown-Fort Knox, KY</fullName>
+        <default>false</default>
+        <label>Elizabethtown-Fort Knox, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Elkhart-Goshen, IN</fullName>
+        <default>false</default>
+        <label>Elkhart-Goshen, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Elko, NV</fullName>
+        <default>false</default>
+        <label>Elko, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>Ellensburg, WA</fullName>
+        <default>false</default>
+        <label>Ellensburg, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Elmira, NY</fullName>
+        <default>false</default>
+        <label>Elmira, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>El Paso, TX</fullName>
+        <default>false</default>
+        <label>El Paso, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Emporia, KS</fullName>
+        <default>false</default>
+        <label>Emporia, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Enid, OK</fullName>
+        <default>false</default>
+        <label>Enid, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Enterprise, AL</fullName>
+        <default>false</default>
+        <label>Enterprise, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Erie, PA</fullName>
+        <default>false</default>
+        <label>Erie, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Escanaba, MI</fullName>
+        <default>false</default>
+        <label>Escanaba, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Eugene, OR</fullName>
+        <default>false</default>
+        <label>Eugene, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Eureka-Arcata-Fortuna, CA</fullName>
+        <default>false</default>
+        <label>Eureka-Arcata-Fortuna, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Evansville, IN-KY</fullName>
+        <default>false</default>
+        <label>Evansville, IN-KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Fairbanks, AK</fullName>
+        <default>false</default>
+        <label>Fairbanks, AK</label>
+    </customValue>
+    <customValue>
+        <fullName>Fairfield, IA</fullName>
+        <default>false</default>
+        <label>Fairfield, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Fargo, ND-MN</fullName>
+        <default>false</default>
+        <label>Fargo, ND-MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Faribault-Northfield, MN</fullName>
+        <default>false</default>
+        <label>Faribault-Northfield, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Farmington, NM</fullName>
+        <default>false</default>
+        <label>Farmington, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Fayetteville, NC</fullName>
+        <default>false</default>
+        <label>Fayetteville, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Fayetteville-Springdale-Rogers, AR-MO</fullName>
+        <default>false</default>
+        <label>Fayetteville-Springdale-Rogers, AR-MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Fergus Falls, MN</fullName>
+        <default>false</default>
+        <label>Fergus Falls, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Fernley, NV</fullName>
+        <default>false</default>
+        <label>Fernley, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>Findlay, OH</fullName>
+        <default>false</default>
+        <label>Findlay, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Flagstaff, AZ</fullName>
+        <default>false</default>
+        <label>Flagstaff, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Flint, MI</fullName>
+        <default>false</default>
+        <label>Flint, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Flint, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Flint, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Florence, SC</fullName>
+        <default>false</default>
+        <label>Florence, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Fond du Lac, WI</fullName>
+        <default>false</default>
+        <label>Fond du Lac, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Forest City, NC</fullName>
+        <default>false</default>
+        <label>Forest City, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Collins, CO</fullName>
+        <default>false</default>
+        <label>Fort Collins, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Collins-Loveland, CO Metro Area</fullName>
+        <default>false</default>
+        <label>Fort Collins-Loveland, CO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Dodge, IA</fullName>
+        <default>false</default>
+        <label>Fort Dodge, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Leonard Wood, MO</fullName>
+        <default>false</default>
+        <label>Fort Leonard Wood, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Madison-Keokuk, IA-IL-MO</fullName>
+        <default>false</default>
+        <label>Fort Madison-Keokuk, IA-IL-MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Morgan, CO</fullName>
+        <default>false</default>
+        <label>Fort Morgan, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Polk South, LA</fullName>
+        <default>false</default>
+        <label>Fort Polk South, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Smith, AR-OK</fullName>
+        <default>false</default>
+        <label>Fort Smith, AR-OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Fort Wayne, IN</fullName>
+        <default>false</default>
+        <label>Fort Wayne, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Frankfort, KY</fullName>
+        <default>false</default>
+        <label>Frankfort, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Fredericksburg, TX</fullName>
+        <default>false</default>
+        <label>Fredericksburg, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Freeport, IL</fullName>
+        <default>false</default>
+        <label>Freeport, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Fremont, NE</fullName>
+        <default>false</default>
+        <label>Fremont, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>Fresno, CA</fullName>
+        <default>false</default>
+        <label>Fresno, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Gadsden, AL</fullName>
+        <default>false</default>
+        <label>Gadsden, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Gainesville, FL</fullName>
+        <default>false</default>
+        <label>Gainesville, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Gainesville, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Gainesville, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Gainesville, GA</fullName>
+        <default>false</default>
+        <label>Gainesville, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Gallup, NM</fullName>
+        <default>false</default>
+        <label>Gallup, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Gardnerville Ranchos, NV</fullName>
+        <default>false</default>
+        <label>Gardnerville Ranchos, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>Georgetown, SC</fullName>
+        <default>false</default>
+        <label>Georgetown, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Gettysburg, PA</fullName>
+        <default>false</default>
+        <label>Gettysburg, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Glasgow, KY</fullName>
+        <default>false</default>
+        <label>Glasgow, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Glens Falls, NY</fullName>
+        <default>false</default>
+        <label>Glens Falls, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Glenwood Springs, CO</fullName>
+        <default>false</default>
+        <label>Glenwood Springs, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Gloversville, NY</fullName>
+        <default>false</default>
+        <label>Gloversville, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Goldsboro, NC</fullName>
+        <default>false</default>
+        <label>Goldsboro, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Forks, ND-MN</fullName>
+        <default>false</default>
+        <label>Grand Forks, ND-MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Forks, ND-MN Metro Area</fullName>
+        <default>false</default>
+        <label>Grand Forks, ND-MN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Junction, CO</fullName>
+        <default>false</default>
+        <label>Grand Junction, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Junction, CO Metro Area</fullName>
+        <default>false</default>
+        <label>Grand Junction, CO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Rapids-Wyoming, MI</fullName>
+        <default>false</default>
+        <label>Grand Rapids-Wyoming, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Rapids-Wyoming-Kentwood, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Grand Rapids-Wyoming-Kentwood, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Grants Pass, OR</fullName>
+        <default>false</default>
+        <label>Grants Pass, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Great Falls, MT</fullName>
+        <default>false</default>
+        <label>Great Falls, MT</label>
+    </customValue>
+    <customValue>
+        <fullName>Great Falls, MT Metro Area</fullName>
+        <default>false</default>
+        <label>Great Falls, MT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Greeley, CO</fullName>
+        <default>false</default>
+        <label>Greeley, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Greeley, CO Metro Area</fullName>
+        <default>false</default>
+        <label>Greeley, CO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Green Bay, WI</fullName>
+        <default>false</default>
+        <label>Green Bay, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Green Bay, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Green Bay, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Greeneville, TN</fullName>
+        <default>false</default>
+        <label>Greeneville, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Greensboro-High Point, NC</fullName>
+        <default>false</default>
+        <label>Greensboro-High Point, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Greensboro-High Point, NC Metro Area</fullName>
+        <default>false</default>
+        <label>Greensboro-High Point, NC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Greenville, NC</fullName>
+        <default>false</default>
+        <label>Greenville, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Greenville-Anderson-Greer, SC Metro Area</fullName>
+        <default>false</default>
+        <label>Greenville-Anderson-Greer, SC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Greenville-Anderson-Mauldin, SC</fullName>
+        <default>false</default>
+        <label>Greenville-Anderson-Mauldin, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Greenwood, SC</fullName>
+        <default>false</default>
+        <label>Greenwood, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Gulfport-Biloxi-Pascagoula, MS</fullName>
+        <default>false</default>
+        <label>Gulfport-Biloxi-Pascagoula, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Hagerstown-Martinsburg, MD-WV</fullName>
+        <default>false</default>
+        <label>Hagerstown-Martinsburg, MD-WV</label>
+    </customValue>
+    <customValue>
+        <fullName>Hailey, ID</fullName>
+        <default>false</default>
+        <label>Hailey, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Hammond, LA</fullName>
+        <default>false</default>
+        <label>Hammond, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Hannibal, MO</fullName>
+        <default>false</default>
+        <label>Hannibal, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Harrisburg-Carlisle, PA</fullName>
+        <default>false</default>
+        <label>Harrisburg-Carlisle, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Harrison, AR</fullName>
+        <default>false</default>
+        <label>Harrison, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Harrisonburg, VA</fullName>
+        <default>false</default>
+        <label>Harrisonburg, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Harrisonburg, VA Metro Area</fullName>
+        <default>false</default>
+        <label>Harrisonburg, VA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Hartford-West Hartford-East Hartford, CT</fullName>
+        <default>false</default>
+        <label>Hartford-West Hartford-East Hartford, CT</label>
+    </customValue>
+    <customValue>
+        <fullName>Hartford-West Hartford-East Hartford, CT Metro Area</fullName>
+        <default>false</default>
+        <label>Hartford-West Hartford-East Hartford, CT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Hastings, NE</fullName>
+        <default>false</default>
+        <label>Hastings, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>Hattiesburg, MS</fullName>
+        <default>false</default>
+        <label>Hattiesburg, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Hays, KS</fullName>
+        <default>false</default>
+        <label>Hays, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Heber, UT</fullName>
+        <default>false</default>
+        <label>Heber, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>Helena, MT</fullName>
+        <default>false</default>
+        <label>Helena, MT</label>
+    </customValue>
+    <customValue>
+        <fullName>Helena, MT Metro Area</fullName>
+        <default>false</default>
+        <label>Helena, MT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Henderson, NC</fullName>
+        <default>false</default>
+        <label>Henderson, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Hermiston-Pendleton, OR</fullName>
+        <default>false</default>
+        <label>Hermiston-Pendleton, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Hickory-Lenoir-Morganton, NC</fullName>
+        <default>false</default>
+        <label>Hickory-Lenoir-Morganton, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Hillsdale, MI</fullName>
+        <default>false</default>
+        <label>Hillsdale, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Hilo, HI</fullName>
+        <default>false</default>
+        <label>Hilo, HI</label>
+    </customValue>
+    <customValue>
+        <fullName>Hilton Head Island-Bluffton-Beaufort, SC</fullName>
+        <default>false</default>
+        <label>Hilton Head Island-Bluffton-Beaufort, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Hilton Head Island-Bluffton-Port Royal, SC Metro Area</fullName>
+        <default>false</default>
+        <label>Hilton Head Island-Bluffton-Port Royal, SC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Holland, MI</fullName>
+        <default>false</default>
+        <label>Holland, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Homosassa Springs, FL</fullName>
+        <default>false</default>
+        <label>Homosassa Springs, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Homosassa Springs, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Homosassa Springs, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Hood River, OR</fullName>
+        <default>false</default>
+        <label>Hood River, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Hot Springs, AR</fullName>
+        <default>false</default>
+        <label>Hot Springs, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Hot Springs, AR Metro Area</fullName>
+        <default>false</default>
+        <label>Hot Springs, AR Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Houghton, MI</fullName>
+        <default>false</default>
+        <label>Houghton, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Houston-Pasadena-The Woodlands, TX Metro Area</fullName>
+        <default>false</default>
+        <label>Houston-Pasadena-The Woodlands, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Houston-The Woodlands-Sugar Land, TX</fullName>
+        <default>false</default>
+        <label>Houston-The Woodlands-Sugar Land, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Hudson, NY</fullName>
+        <default>false</default>
+        <label>Hudson, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Huntington, IN</fullName>
+        <default>false</default>
+        <label>Huntington, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Huntington-Ashland, WV-KY-OH</fullName>
+        <default>false</default>
+        <label>Huntington-Ashland, WV-KY-OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Huntsville, AL</fullName>
+        <default>false</default>
+        <label>Huntsville, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Huntsville, AL Metro Area</fullName>
+        <default>false</default>
+        <label>Huntsville, AL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Huntsville, TX</fullName>
+        <default>false</default>
+        <label>Huntsville, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Huron, SD</fullName>
+        <default>false</default>
+        <label>Huron, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Hutchinson, KS</fullName>
+        <default>false</default>
+        <label>Hutchinson, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Hutchinson, MN</fullName>
+        <default>false</default>
+        <label>Hutchinson, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Idaho Falls, ID</fullName>
+        <default>false</default>
+        <label>Idaho Falls, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Idaho Falls, ID Metro Area</fullName>
+        <default>false</default>
+        <label>Idaho Falls, ID Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Indianapolis-Carmel-Anderson, IN</fullName>
+        <default>false</default>
+        <label>Indianapolis-Carmel-Anderson, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Indianapolis-Carmel-Greenwood, IN Metro Area</fullName>
+        <default>false</default>
+        <label>Indianapolis-Carmel-Greenwood, IN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Ionia, MI</fullName>
+        <default>false</default>
+        <label>Ionia, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Iowa City, IA</fullName>
+        <default>false</default>
+        <label>Iowa City, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Iowa City, IA Metro Area</fullName>
+        <default>false</default>
+        <label>Iowa City, IA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Iron Mountain, MI-WI</fullName>
+        <default>false</default>
+        <label>Iron Mountain, MI-WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Ithaca, NY</fullName>
+        <default>false</default>
+        <label>Ithaca, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Jackson, MI</fullName>
+        <default>false</default>
+        <label>Jackson, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Jackson, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Jackson, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Jackson, MS</fullName>
+        <default>false</default>
+        <label>Jackson, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Jackson, MS Metro Area</fullName>
+        <default>false</default>
+        <label>Jackson, MS Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Jackson, TN</fullName>
+        <default>false</default>
+        <label>Jackson, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Jackson, WY-ID</fullName>
+        <default>false</default>
+        <label>Jackson, WY-ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Jacksonville, FL</fullName>
+        <default>false</default>
+        <label>Jacksonville, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Jacksonville, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Jacksonville, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Jacksonville, NC</fullName>
+        <default>false</default>
+        <label>Jacksonville, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Jacksonville, TX</fullName>
+        <default>false</default>
+        <label>Jacksonville, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Jamestown, ND</fullName>
+        <default>false</default>
+        <label>Jamestown, ND</label>
+    </customValue>
+    <customValue>
+        <fullName>Janesville-Beloit, WI</fullName>
+        <default>false</default>
+        <label>Janesville-Beloit, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Janesville-Beloit, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Janesville-Beloit, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Jasper, IN</fullName>
+        <default>false</default>
+        <label>Jasper, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Jefferson, GA</fullName>
+        <default>false</default>
+        <label>Jefferson, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Jefferson City, MO</fullName>
+        <default>false</default>
+        <label>Jefferson City, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Johnson City, TN</fullName>
+        <default>false</default>
+        <label>Johnson City, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Johnson City, TN Metro Area</fullName>
+        <default>false</default>
+        <label>Johnson City, TN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Johnstown, PA</fullName>
+        <default>false</default>
+        <label>Johnstown, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Jonesboro, AR</fullName>
+        <default>false</default>
+        <label>Jonesboro, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Joplin, MO</fullName>
+        <default>false</default>
+        <label>Joplin, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Junction City, KS</fullName>
+        <default>false</default>
+        <label>Junction City, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Juneau, AK</fullName>
+        <default>false</default>
+        <label>Juneau, AK</label>
+    </customValue>
+    <customValue>
+        <fullName>Kahului-Wailuku-Lahaina, HI</fullName>
+        <default>false</default>
+        <label>Kahului-Wailuku-Lahaina, HI</label>
+    </customValue>
+    <customValue>
+        <fullName>Kalamazoo-Portage, MI</fullName>
+        <default>false</default>
+        <label>Kalamazoo-Portage, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Kalamazoo-Portage, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Kalamazoo-Portage, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Kalispell, MT</fullName>
+        <default>false</default>
+        <label>Kalispell, MT</label>
+    </customValue>
+    <customValue>
+        <fullName>Kankakee, IL</fullName>
+        <default>false</default>
+        <label>Kankakee, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Kansas City, MO-KS</fullName>
+        <default>false</default>
+        <label>Kansas City, MO-KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Kansas City, MO-KS Metro Area</fullName>
+        <default>false</default>
+        <label>Kansas City, MO-KS Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Kapaa, HI</fullName>
+        <default>false</default>
+        <label>Kapaa, HI</label>
+    </customValue>
+    <customValue>
+        <fullName>Kearney, NE</fullName>
+        <default>false</default>
+        <label>Kearney, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>Keene, NH</fullName>
+        <default>false</default>
+        <label>Keene, NH</label>
+    </customValue>
+    <customValue>
+        <fullName>Kennewick-Richland, WA</fullName>
+        <default>false</default>
+        <label>Kennewick-Richland, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Kennewick-Richland, WA Metro Area</fullName>
+        <default>false</default>
+        <label>Kennewick-Richland, WA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Key West, FL</fullName>
+        <default>false</default>
+        <label>Key West, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Kill Devil Hills, NC</fullName>
+        <default>false</default>
+        <label>Kill Devil Hills, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Killeen-Temple, TX</fullName>
+        <default>false</default>
+        <label>Killeen-Temple, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Kingsport-Bristol-Bristol, TN-VA</fullName>
+        <default>false</default>
+        <label>Kingsport-Bristol-Bristol, TN-VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Kingston, NY</fullName>
+        <default>false</default>
+        <label>Kingston, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Kingston, NY Metro Area</fullName>
+        <default>false</default>
+        <label>Kingston, NY Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Kingsville, TX</fullName>
+        <default>false</default>
+        <label>Kingsville, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Kirksville, MO</fullName>
+        <default>false</default>
+        <label>Kirksville, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Klamath Falls, OR</fullName>
+        <default>false</default>
+        <label>Klamath Falls, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Knoxville, TN</fullName>
+        <default>false</default>
+        <label>Knoxville, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Knoxville, TN Metro Area</fullName>
+        <default>false</default>
+        <label>Knoxville, TN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Kokomo, IN</fullName>
+        <default>false</default>
+        <label>Kokomo, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Kokomo, IN Metro Area</fullName>
+        <default>false</default>
+        <label>Kokomo, IN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Laconia, NH</fullName>
+        <default>false</default>
+        <label>Laconia, NH</label>
+    </customValue>
+    <customValue>
+        <fullName>La Crosse-Onalaska, WI-MN</fullName>
+        <default>false</default>
+        <label>La Crosse-Onalaska, WI-MN</label>
+    </customValue>
+    <customValue>
+        <fullName>La Crosse-Onalaska, WI-MN Metro Area</fullName>
+        <default>false</default>
+        <label>La Crosse-Onalaska, WI-MN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Lafayette, LA</fullName>
+        <default>false</default>
+        <label>Lafayette, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Lafayette-West Lafayette, IN</fullName>
+        <default>false</default>
+        <label>Lafayette-West Lafayette, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>LaGrange, GA</fullName>
+        <default>false</default>
+        <label>LaGrange, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Lake Charles, LA</fullName>
+        <default>false</default>
+        <label>Lake Charles, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Lake City, FL</fullName>
+        <default>false</default>
+        <label>Lake City, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Lake Havasu City-Kingman, AZ</fullName>
+        <default>false</default>
+        <label>Lake Havasu City-Kingman, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Lake Havasu City-Kingman, AZ Metro Area</fullName>
+        <default>false</default>
+        <label>Lake Havasu City-Kingman, AZ Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Lakeland-Winter Haven, FL</fullName>
+        <default>false</default>
+        <label>Lakeland-Winter Haven, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Lancaster, PA</fullName>
+        <default>false</default>
+        <label>Lancaster, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Lancaster, PA Metro Area</fullName>
+        <default>false</default>
+        <label>Lancaster, PA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Lansing-East Lansing, MI</fullName>
+        <default>false</default>
+        <label>Lansing-East Lansing, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Lansing-East Lansing, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Lansing-East Lansing, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Laramie, WY</fullName>
+        <default>false</default>
+        <label>Laramie, WY</label>
+    </customValue>
+    <customValue>
+        <fullName>Laredo, TX</fullName>
+        <default>false</default>
+        <label>Laredo, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Laredo, TX Metro Area</fullName>
+        <default>false</default>
+        <label>Laredo, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Las Cruces, NM</fullName>
+        <default>false</default>
+        <label>Las Cruces, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Las Cruces, NM Metro Area</fullName>
+        <default>false</default>
+        <label>Las Cruces, NM Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Las Vegas, NM</fullName>
+        <default>false</default>
+        <label>Las Vegas, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Las Vegas-Henderson-North Las Vegas, NV Metro Area</fullName>
+        <default>false</default>
+        <label>Las Vegas-Henderson-North Las Vegas, NV Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Las Vegas-Henderson-Paradise, NV</fullName>
+        <default>false</default>
+        <label>Las Vegas-Henderson-Paradise, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>Lawrence, KS</fullName>
+        <default>false</default>
+        <label>Lawrence, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Lawrence, KS Metro Area</fullName>
+        <default>false</default>
+        <label>Lawrence, KS Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Lawton, OK</fullName>
+        <default>false</default>
+        <label>Lawton, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Lebanon, PA</fullName>
+        <default>false</default>
+        <label>Lebanon, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Lewisburg, PA</fullName>
+        <default>false</default>
+        <label>Lewisburg, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Lewisburg, TN</fullName>
+        <default>false</default>
+        <label>Lewisburg, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Lewiston, ID-WA</fullName>
+        <default>false</default>
+        <label>Lewiston, ID-WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Lewiston-Auburn, ME</fullName>
+        <default>false</default>
+        <label>Lewiston-Auburn, ME</label>
+    </customValue>
+    <customValue>
+        <fullName>Lexington, NE</fullName>
+        <default>false</default>
+        <label>Lexington, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>Lexington-Fayette, KY</fullName>
+        <default>false</default>
+        <label>Lexington-Fayette, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Lima, OH</fullName>
+        <default>false</default>
+        <label>Lima, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Lincoln, IL</fullName>
+        <default>false</default>
+        <label>Lincoln, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Lincoln, NE</fullName>
+        <default>false</default>
+        <label>Lincoln, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>Lincoln, NE Metro Area</fullName>
+        <default>false</default>
+        <label>Lincoln, NE Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Little Rock-North Little Rock-Conway, AR</fullName>
+        <default>false</default>
+        <label>Little Rock-North Little Rock-Conway, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Little Rock-North Little Rock-Conway, AR Metro Area</fullName>
+        <default>false</default>
+        <label>Little Rock-North Little Rock-Conway, AR Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Location 2</fullName>
+        <default>false</default>
+        <label>Location 2</label>
+    </customValue>
+    <customValue>
+        <fullName>Lock Haven, PA</fullName>
+        <default>false</default>
+        <label>Lock Haven, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Logan, UT-ID</fullName>
+        <default>false</default>
+        <label>Logan, UT-ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Logansport, IN</fullName>
+        <default>false</default>
+        <label>Logansport, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Longview, TX</fullName>
+        <default>false</default>
+        <label>Longview, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Longview, WA</fullName>
+        <default>false</default>
+        <label>Longview, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Los Alamos, NM</fullName>
+        <default>false</default>
+        <label>Los Alamos, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Los Angeles-Long Beach-Anaheim, CA</fullName>
+        <default>false</default>
+        <label>Los Angeles-Long Beach-Anaheim, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Los Angeles-Long Beach-Anaheim, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Los Angeles-Long Beach-Anaheim, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Louisville/Jefferson County, KY-IN</fullName>
+        <default>false</default>
+        <label>Louisville/Jefferson County, KY-IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Louisville/Jefferson County, KY-IN Metro Area</fullName>
+        <default>false</default>
+        <label>Louisville/Jefferson County, KY-IN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Lubbock, TX</fullName>
+        <default>false</default>
+        <label>Lubbock, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Ludington, MI</fullName>
+        <default>false</default>
+        <label>Ludington, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Lufkin, TX</fullName>
+        <default>false</default>
+        <label>Lufkin, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Lumberton, NC</fullName>
+        <default>false</default>
+        <label>Lumberton, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Lynchburg, VA</fullName>
+        <default>false</default>
+        <label>Lynchburg, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Macomb, IL</fullName>
+        <default>false</default>
+        <label>Macomb, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Macon, GA</fullName>
+        <default>false</default>
+        <label>Macon, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Macon-Bibb County, GA Metro Area</fullName>
+        <default>false</default>
+        <label>Macon-Bibb County, GA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Madera, CA</fullName>
+        <default>false</default>
+        <label>Madera, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Madison, IN</fullName>
+        <default>false</default>
+        <label>Madison, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Madison, WI</fullName>
+        <default>false</default>
+        <label>Madison, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Madison, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Madison, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Madisonville, KY</fullName>
+        <default>false</default>
+        <label>Madisonville, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Magnolia, AR</fullName>
+        <default>false</default>
+        <label>Magnolia, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Manchester-Nashua, NH</fullName>
+        <default>false</default>
+        <label>Manchester-Nashua, NH</label>
+    </customValue>
+    <customValue>
+        <fullName>Manchester-Nashua, NH Metro Area</fullName>
+        <default>false</default>
+        <label>Manchester-Nashua, NH Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Manhattan, KS</fullName>
+        <default>false</default>
+        <label>Manhattan, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Manhattan, KS Metro Area</fullName>
+        <default>false</default>
+        <label>Manhattan, KS Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Manitowoc, WI</fullName>
+        <default>false</default>
+        <label>Manitowoc, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Mankato, MN Metro Area</fullName>
+        <default>false</default>
+        <label>Mankato, MN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Mankato-North Mankato, MN</fullName>
+        <default>false</default>
+        <label>Mankato-North Mankato, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Marinette, WI-MI</fullName>
+        <default>false</default>
+        <label>Marinette, WI-MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Marion, IN</fullName>
+        <default>false</default>
+        <label>Marion, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Marion, OH</fullName>
+        <default>false</default>
+        <label>Marion, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Marquette, MI</fullName>
+        <default>false</default>
+        <label>Marquette, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Marshall, MN</fullName>
+        <default>false</default>
+        <label>Marshall, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Marshall, MO</fullName>
+        <default>false</default>
+        <label>Marshall, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Marshall, TX</fullName>
+        <default>false</default>
+        <label>Marshall, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Marshalltown, IA</fullName>
+        <default>false</default>
+        <label>Marshalltown, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Martin, TN</fullName>
+        <default>false</default>
+        <label>Martin, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Mason City, IA</fullName>
+        <default>false</default>
+        <label>Mason City, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Mayfield, KY</fullName>
+        <default>false</default>
+        <label>Mayfield, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>McAllen-Edinburg-Mission, TX</fullName>
+        <default>false</default>
+        <label>McAllen-Edinburg-Mission, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>McMinnville, TN</fullName>
+        <default>false</default>
+        <label>McMinnville, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>McPherson, KS</fullName>
+        <default>false</default>
+        <label>McPherson, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Meadville, PA</fullName>
+        <default>false</default>
+        <label>Meadville, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Medford, OR</fullName>
+        <default>false</default>
+        <label>Medford, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Memphis, TN-MS-AR</fullName>
+        <default>false</default>
+        <label>Memphis, TN-MS-AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Memphis, TN-MS-AR Metro Area</fullName>
+        <default>false</default>
+        <label>Memphis, TN-MS-AR Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Menomonie, WI</fullName>
+        <default>false</default>
+        <label>Menomonie, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Merced, CA</fullName>
+        <default>false</default>
+        <label>Merced, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Meridian, MS</fullName>
+        <default>false</default>
+        <label>Meridian, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Merrill, WI</fullName>
+        <default>false</default>
+        <label>Merrill, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Miami-Fort Lauderdale-West Palm Beach, FL</fullName>
+        <default>false</default>
+        <label>Miami-Fort Lauderdale-West Palm Beach, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Miami-Fort Lauderdale-West Palm Beach, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Miami-Fort Lauderdale-West Palm Beach, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Michigan City-La Porte, IN</fullName>
+        <default>false</default>
+        <label>Michigan City-La Porte, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Michigan City-La Porte, IN Metro Area</fullName>
+        <default>false</default>
+        <label>Michigan City-La Porte, IN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Midland, MI</fullName>
+        <default>false</default>
+        <label>Midland, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Midland, TX</fullName>
+        <default>false</default>
+        <label>Midland, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Milledgeville, GA</fullName>
+        <default>false</default>
+        <label>Milledgeville, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Milwaukee-Waukesha, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Milwaukee-Waukesha, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Milwaukee-Waukesha-West Allis, WI</fullName>
+        <default>false</default>
+        <label>Milwaukee-Waukesha-West Allis, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Minneapolis-St. Paul-Bloomington, MN-WI</fullName>
+        <default>false</default>
+        <label>Minneapolis-St. Paul-Bloomington, MN-WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Minot, ND</fullName>
+        <default>false</default>
+        <label>Minot, ND</label>
+    </customValue>
+    <customValue>
+        <fullName>Minot, ND Metro Area</fullName>
+        <default>false</default>
+        <label>Minot, ND Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Missoula, MT</fullName>
+        <default>false</default>
+        <label>Missoula, MT</label>
+    </customValue>
+    <customValue>
+        <fullName>Mitchell, SD</fullName>
+        <default>false</default>
+        <label>Mitchell, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Moberly, MO</fullName>
+        <default>false</default>
+        <label>Moberly, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Mobile, AL</fullName>
+        <default>false</default>
+        <label>Mobile, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Modesto, CA</fullName>
+        <default>false</default>
+        <label>Modesto, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Monroe, MI</fullName>
+        <default>false</default>
+        <label>Monroe, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Montgomery, AL</fullName>
+        <default>false</default>
+        <label>Montgomery, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Montrose, CO</fullName>
+        <default>false</default>
+        <label>Montrose, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Morehead City, NC</fullName>
+        <default>false</default>
+        <label>Morehead City, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Morgantown, WV</fullName>
+        <default>false</default>
+        <label>Morgantown, WV</label>
+    </customValue>
+    <customValue>
+        <fullName>Moscow, ID</fullName>
+        <default>false</default>
+        <label>Moscow, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Moses Lake, WA</fullName>
+        <default>false</default>
+        <label>Moses Lake, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Mountain Home, AR</fullName>
+        <default>false</default>
+        <label>Mountain Home, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Mountain Home, ID</fullName>
+        <default>false</default>
+        <label>Mountain Home, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Mount Pleasant, MI</fullName>
+        <default>false</default>
+        <label>Mount Pleasant, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Mount Sterling, KY</fullName>
+        <default>false</default>
+        <label>Mount Sterling, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Mount Vernon, IL</fullName>
+        <default>false</default>
+        <label>Mount Vernon, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Mount Vernon-Anacortes, WA</fullName>
+        <default>false</default>
+        <label>Mount Vernon-Anacortes, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Mount Vernon-Anacortes, WA Metro Area</fullName>
+        <default>false</default>
+        <label>Mount Vernon-Anacortes, WA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Muncie, IN</fullName>
+        <default>false</default>
+        <label>Muncie, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Murray, KY</fullName>
+        <default>false</default>
+        <label>Murray, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Muscatine, IA</fullName>
+        <default>false</default>
+        <label>Muscatine, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Muskegon, MI</fullName>
+        <default>false</default>
+        <label>Muskegon, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Muskegon-Norton Shores, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Muskegon-Norton Shores, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Muskogee, OK</fullName>
+        <default>false</default>
+        <label>Muskogee, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Myrtle Beach-Conway-North Myrtle Beach, SC Metro Area</fullName>
+        <default>false</default>
+        <label>Myrtle Beach-Conway-North Myrtle Beach, SC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Myrtle Beach-Conway-North Myrtle Beach, SC-NC</fullName>
+        <default>false</default>
+        <label>Myrtle Beach-Conway-North Myrtle Beach, SC-NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Nacogdoches, TX</fullName>
+        <default>false</default>
+        <label>Nacogdoches, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Napa, CA</fullName>
+        <default>false</default>
+        <label>Napa, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Napa, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Napa, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Naples-Immokalee-Marco Island, FL</fullName>
+        <default>false</default>
+        <label>Naples-Immokalee-Marco Island, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Naples-Marco Island, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Naples-Marco Island, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Nashville-Davidson--Murfreesboro--Franklin, TN</fullName>
+        <default>false</default>
+        <label>Nashville-Davidson--Murfreesboro--Franklin, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area</fullName>
+        <default>false</default>
+        <label>Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Natchez, MS-LA</fullName>
+        <default>false</default>
+        <label>Natchez, MS-LA</label>
+    </customValue>
+    <customValue>
+        <fullName>New Bern, NC</fullName>
+        <default>false</default>
+        <label>New Bern, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Newberry, SC</fullName>
+        <default>false</default>
+        <label>Newberry, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>New Castle, PA</fullName>
+        <default>false</default>
+        <label>New Castle, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>New Haven-Milford, CT</fullName>
+        <default>false</default>
+        <label>New Haven-Milford, CT</label>
+    </customValue>
+    <customValue>
+        <fullName>New Orleans-Metairie, LA</fullName>
+        <default>false</default>
+        <label>New Orleans-Metairie, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Newport, OR</fullName>
+        <default>false</default>
+        <label>Newport, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Newton, IA</fullName>
+        <default>false</default>
+        <label>Newton, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>New Ulm, MN</fullName>
+        <default>false</default>
+        <label>New Ulm, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>New York-Newark-Jersey City, NY-NJ Metro Area</fullName>
+        <default>false</default>
+        <label>New York-Newark-Jersey City, NY-NJ Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>New York-Newark-Jersey City, NY-NJ-PA</fullName>
+        <default>false</default>
+        <label>New York-Newark-Jersey City, NY-NJ-PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Niles, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Niles, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Niles-Benton Harbor, MI</fullName>
+        <default>false</default>
+        <label>Niles-Benton Harbor, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Nogales, AZ</fullName>
+        <default>false</default>
+        <label>Nogales, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Norfolk, NE</fullName>
+        <default>false</default>
+        <label>Norfolk, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>North Platte, NE</fullName>
+        <default>false</default>
+        <label>North Platte, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>North Port-Bradenton-Sarasota, FL Metro Area</fullName>
+        <default>false</default>
+        <label>North Port-Bradenton-Sarasota, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>North Port-Sarasota-Bradenton, FL</fullName>
+        <default>false</default>
+        <label>North Port-Sarasota-Bradenton, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>North Vernon, IN</fullName>
+        <default>false</default>
+        <label>North Vernon, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>North Wilkesboro, NC</fullName>
+        <default>false</default>
+        <label>North Wilkesboro, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Norwich-New London, CT</fullName>
+        <default>false</default>
+        <label>Norwich-New London, CT</label>
+    </customValue>
+    <customValue>
+        <fullName>Norwich-New London-Willimantic, CT Metro Area</fullName>
+        <default>false</default>
+        <label>Norwich-New London-Willimantic, CT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Oak Harbor, WA</fullName>
+        <default>false</default>
+        <label>Oak Harbor, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Ocala, FL</fullName>
+        <default>false</default>
+        <label>Ocala, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Ocala, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Ocala, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Ocean City, NJ</fullName>
+        <default>false</default>
+        <label>Ocean City, NJ</label>
+    </customValue>
+    <customValue>
+        <fullName>Odessa, TX</fullName>
+        <default>false</default>
+        <label>Odessa, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Ogden, UT Metro Area</fullName>
+        <default>false</default>
+        <label>Ogden, UT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Ogden-Clearfield, UT</fullName>
+        <default>false</default>
+        <label>Ogden-Clearfield, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>Ogdensburg-Massena, NY</fullName>
+        <default>false</default>
+        <label>Ogdensburg-Massena, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Oil City, PA</fullName>
+        <default>false</default>
+        <label>Oil City, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Oklahoma City, OK</fullName>
+        <default>false</default>
+        <label>Oklahoma City, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Oklahoma City, OK Metro Area</fullName>
+        <default>false</default>
+        <label>Oklahoma City, OK Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Olympia-Lacey-Tumwater, WA Metro Area</fullName>
+        <default>false</default>
+        <label>Olympia-Lacey-Tumwater, WA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Olympia-Tumwater, WA</fullName>
+        <default>false</default>
+        <label>Olympia-Tumwater, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Omaha, NE-IA Metro Area</fullName>
+        <default>false</default>
+        <label>Omaha, NE-IA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Omaha-Council Bluffs, NE-IA</fullName>
+        <default>false</default>
+        <label>Omaha-Council Bluffs, NE-IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Oneonta, NY</fullName>
+        <default>false</default>
+        <label>Oneonta, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Ontario, OR-ID</fullName>
+        <default>false</default>
+        <label>Ontario, OR-ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Orlando-Kissimmee-Sanford, FL</fullName>
+        <default>false</default>
+        <label>Orlando-Kissimmee-Sanford, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Orlando-Kissimmee-Sanford, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Orlando-Kissimmee-Sanford, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Oshkosh-Neenah, WI</fullName>
+        <default>false</default>
+        <label>Oshkosh-Neenah, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Oshkosh-Neenah, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Oshkosh-Neenah, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Oskaloosa, IA</fullName>
+        <default>false</default>
+        <label>Oskaloosa, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Ottawa, KS</fullName>
+        <default>false</default>
+        <label>Ottawa, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Ottawa-Peru, IL</fullName>
+        <default>false</default>
+        <label>Ottawa-Peru, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Ottumwa, IA</fullName>
+        <default>false</default>
+        <label>Ottumwa, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Owatonna, MN</fullName>
+        <default>false</default>
+        <label>Owatonna, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Owensboro, KY</fullName>
+        <default>false</default>
+        <label>Owensboro, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Owosso, MI</fullName>
+        <default>false</default>
+        <label>Owosso, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Oxford, MS</fullName>
+        <default>false</default>
+        <label>Oxford, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Oxnard-Thousand Oaks-Ventura, CA</fullName>
+        <default>false</default>
+        <label>Oxnard-Thousand Oaks-Ventura, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Oxnard-Thousand Oaks-Ventura, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Oxnard-Thousand Oaks-Ventura, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Ozark, AL</fullName>
+        <default>false</default>
+        <label>Ozark, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Paducah, KY-IL</fullName>
+        <default>false</default>
+        <label>Paducah, KY-IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Paducah, KY-IL Metro Area</fullName>
+        <default>false</default>
+        <label>Paducah, KY-IL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Pahrump, NV</fullName>
+        <default>false</default>
+        <label>Pahrump, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>Palatka, FL</fullName>
+        <default>false</default>
+        <label>Palatka, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Palm Bay-Melbourne-Titusville, FL</fullName>
+        <default>false</default>
+        <label>Palm Bay-Melbourne-Titusville, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Palm Bay-Melbourne-Titusville, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Palm Bay-Melbourne-Titusville, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Panama City, FL</fullName>
+        <default>false</default>
+        <label>Panama City, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Panama City-Panama City Beach, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Panama City-Panama City Beach, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Paragould, AR</fullName>
+        <default>false</default>
+        <label>Paragould, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Payson, AZ</fullName>
+        <default>false</default>
+        <label>Payson, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Pensacola-Ferry Pass-Brent, FL</fullName>
+        <default>false</default>
+        <label>Pensacola-Ferry Pass-Brent, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Pensacola-Ferry Pass-Brent, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Pensacola-Ferry Pass-Brent, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Peoria, IL</fullName>
+        <default>false</default>
+        <label>Peoria, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Philadelphia-Camden-Wilmington, PA-NJ-DE-MD</fullName>
+        <default>false</default>
+        <label>Philadelphia-Camden-Wilmington, PA-NJ-DE-MD</label>
+    </customValue>
+    <customValue>
+        <fullName>Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area</fullName>
+        <default>false</default>
+        <label>Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Phoenix-Mesa-Chandler, AZ Metro Area</fullName>
+        <default>false</default>
+        <label>Phoenix-Mesa-Chandler, AZ Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Phoenix-Mesa-Scottsdale, AZ</fullName>
+        <default>false</default>
+        <label>Phoenix-Mesa-Scottsdale, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Picayune, MS</fullName>
+        <default>false</default>
+        <label>Picayune, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Pierre, SD</fullName>
+        <default>false</default>
+        <label>Pierre, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Pine Bluff, AR</fullName>
+        <default>false</default>
+        <label>Pine Bluff, AR</label>
+    </customValue>
+    <customValue>
+        <fullName>Pinehurst-Southern Pines, NC</fullName>
+        <default>false</default>
+        <label>Pinehurst-Southern Pines, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Pittsburg, KS</fullName>
+        <default>false</default>
+        <label>Pittsburg, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Pittsburgh, PA</fullName>
+        <default>false</default>
+        <label>Pittsburgh, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Pittsburgh, PA Metro Area</fullName>
+        <default>false</default>
+        <label>Pittsburgh, PA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Pittsfield, MA</fullName>
+        <default>false</default>
+        <label>Pittsfield, MA</label>
+    </customValue>
+    <customValue>
+        <fullName>Platteville, WI</fullName>
+        <default>false</default>
+        <label>Platteville, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Plattsburgh, NY</fullName>
+        <default>false</default>
+        <label>Plattsburgh, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Pocatello, ID</fullName>
+        <default>false</default>
+        <label>Pocatello, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Point Pleasant, WV-OH</fullName>
+        <default>false</default>
+        <label>Point Pleasant, WV-OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Ponca City, OK</fullName>
+        <default>false</default>
+        <label>Ponca City, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Ponce, PR</fullName>
+        <default>false</default>
+        <label>Ponce, PR</label>
+    </customValue>
+    <customValue>
+        <fullName>Portales, NM</fullName>
+        <default>false</default>
+        <label>Portales, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Port Angeles, WA</fullName>
+        <default>false</default>
+        <label>Port Angeles, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Portland-South Portland, ME</fullName>
+        <default>false</default>
+        <label>Portland-South Portland, ME</label>
+    </customValue>
+    <customValue>
+        <fullName>Portland-South Portland, ME Metro Area</fullName>
+        <default>false</default>
+        <label>Portland-South Portland, ME Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Portland-Vancouver-Hillsboro, OR-WA</fullName>
+        <default>false</default>
+        <label>Portland-Vancouver-Hillsboro, OR-WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Portland-Vancouver-Hillsboro, OR-WA Metro Area</fullName>
+        <default>false</default>
+        <label>Portland-Vancouver-Hillsboro, OR-WA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Port St. Lucie, FL</fullName>
+        <default>false</default>
+        <label>Port St. Lucie, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Port St. Lucie, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Port St. Lucie, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Prescott, AZ</fullName>
+        <default>false</default>
+        <label>Prescott, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Prescott Valley-Prescott, AZ Metro Area</fullName>
+        <default>false</default>
+        <label>Prescott Valley-Prescott, AZ Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Providence-Warwick, RI-MA</fullName>
+        <default>false</default>
+        <label>Providence-Warwick, RI-MA</label>
+    </customValue>
+    <customValue>
+        <fullName>Providence-Warwick, RI-MA Metro Area</fullName>
+        <default>false</default>
+        <label>Providence-Warwick, RI-MA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Provo-Orem, UT</fullName>
+        <default>false</default>
+        <label>Provo-Orem, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>Provo-Orem-Lehi, UT Metro Area</fullName>
+        <default>false</default>
+        <label>Provo-Orem-Lehi, UT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Pueblo, CO</fullName>
+        <default>false</default>
+        <label>Pueblo, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Pueblo, CO Metro Area</fullName>
+        <default>false</default>
+        <label>Pueblo, CO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Pullman, WA</fullName>
+        <default>false</default>
+        <label>Pullman, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Punta Gorda, FL</fullName>
+        <default>false</default>
+        <label>Punta Gorda, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Punta Gorda, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Punta Gorda, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Quincy, IL-MO</fullName>
+        <default>false</default>
+        <label>Quincy, IL-MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Racine, WI</fullName>
+        <default>false</default>
+        <label>Racine, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Racine-Mount Pleasant, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Racine-Mount Pleasant, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Raleigh, NC</fullName>
+        <default>false</default>
+        <label>Raleigh, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Raleigh-Cary, NC Metro Area</fullName>
+        <default>false</default>
+        <label>Raleigh-Cary, NC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Rapid City, SD</fullName>
+        <default>false</default>
+        <label>Rapid City, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Rapid City, SD Metro Area</fullName>
+        <default>false</default>
+        <label>Rapid City, SD Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Raymondville, TX</fullName>
+        <default>false</default>
+        <label>Raymondville, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Reading, PA</fullName>
+        <default>false</default>
+        <label>Reading, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Red Bluff, CA</fullName>
+        <default>false</default>
+        <label>Red Bluff, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Redding, CA</fullName>
+        <default>false</default>
+        <label>Redding, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Red Wing, MN</fullName>
+        <default>false</default>
+        <label>Red Wing, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Reno, NV</fullName>
+        <default>false</default>
+        <label>Reno, NV</label>
+    </customValue>
+    <customValue>
+        <fullName>Reno, NV Metro Area</fullName>
+        <default>false</default>
+        <label>Reno, NV Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Rexburg, ID</fullName>
+        <default>false</default>
+        <label>Rexburg, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Richmond, IN</fullName>
+        <default>false</default>
+        <label>Richmond, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Richmond, VA</fullName>
+        <default>false</default>
+        <label>Richmond, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Richmond, VA Metro Area</fullName>
+        <default>false</default>
+        <label>Richmond, VA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Richmond-Berea, KY</fullName>
+        <default>false</default>
+        <label>Richmond-Berea, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Riverside-San Bernardino-Ontario, CA</fullName>
+        <default>false</default>
+        <label>Riverside-San Bernardino-Ontario, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Riverside-San Bernardino-Ontario, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Riverside-San Bernardino-Ontario, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Riverton, WY</fullName>
+        <default>false</default>
+        <label>Riverton, WY</label>
+    </customValue>
+    <customValue>
+        <fullName>Roanoke, VA</fullName>
+        <default>false</default>
+        <label>Roanoke, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Roanoke, VA Metro Area</fullName>
+        <default>false</default>
+        <label>Roanoke, VA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Rochelle, IL</fullName>
+        <default>false</default>
+        <label>Rochelle, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Rochester, MN</fullName>
+        <default>false</default>
+        <label>Rochester, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Rochester, MN Metro Area</fullName>
+        <default>false</default>
+        <label>Rochester, MN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Rochester, NY</fullName>
+        <default>false</default>
+        <label>Rochester, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Rochester, NY Metro Area</fullName>
+        <default>false</default>
+        <label>Rochester, NY Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Rockford, IL</fullName>
+        <default>false</default>
+        <label>Rockford, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Rockford, IL Metro Area</fullName>
+        <default>false</default>
+        <label>Rockford, IL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Rock Springs, WY</fullName>
+        <default>false</default>
+        <label>Rock Springs, WY</label>
+    </customValue>
+    <customValue>
+        <fullName>Rolla, MO</fullName>
+        <default>false</default>
+        <label>Rolla, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Rome, GA</fullName>
+        <default>false</default>
+        <label>Rome, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Roseburg, OR</fullName>
+        <default>false</default>
+        <label>Roseburg, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Roswell, NM</fullName>
+        <default>false</default>
+        <label>Roswell, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Rutland, VT</fullName>
+        <default>false</default>
+        <label>Rutland, VT</label>
+    </customValue>
+    <customValue>
+        <fullName>Sacramento--Roseville--Arden-Arcade, CA</fullName>
+        <default>false</default>
+        <label>Sacramento--Roseville--Arden-Arcade, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Sacramento-Roseville-Folsom, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Sacramento-Roseville-Folsom, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Saginaw, MI</fullName>
+        <default>false</default>
+        <label>Saginaw, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Salem, OR</fullName>
+        <default>false</default>
+        <label>Salem, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>Salina, KS</fullName>
+        <default>false</default>
+        <label>Salina, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Salinas, CA</fullName>
+        <default>false</default>
+        <label>Salinas, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Salisbury, MD-DE</fullName>
+        <default>false</default>
+        <label>Salisbury, MD-DE</label>
+    </customValue>
+    <customValue>
+        <fullName>Salt Lake City, UT</fullName>
+        <default>false</default>
+        <label>Salt Lake City, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>Salt Lake City-Murray, UT Metro Area</fullName>
+        <default>false</default>
+        <label>Salt Lake City-Murray, UT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>San Angelo, TX</fullName>
+        <default>false</default>
+        <label>San Angelo, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>San Antonio-New Braunfels, TX</fullName>
+        <default>false</default>
+        <label>San Antonio-New Braunfels, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>San Antonio-New Braunfels, TX Metro Area</fullName>
+        <default>false</default>
+        <label>San Antonio-New Braunfels, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>San Diego-Carlsbad, CA</fullName>
+        <default>false</default>
+        <label>San Diego-Carlsbad, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>San Diego-Chula Vista-Carlsbad, CA Metro Area</fullName>
+        <default>false</default>
+        <label>San Diego-Chula Vista-Carlsbad, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Sandpoint, ID</fullName>
+        <default>false</default>
+        <label>Sandpoint, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Sandusky, OH</fullName>
+        <default>false</default>
+        <label>Sandusky, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Sanford, NC</fullName>
+        <default>false</default>
+        <label>Sanford, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>San Francisco-Oakland-Fremont, CA Metro Area</fullName>
+        <default>false</default>
+        <label>San Francisco-Oakland-Fremont, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>San Francisco-Oakland-Hayward, CA</fullName>
+        <default>false</default>
+        <label>San Francisco-Oakland-Hayward, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>San Jose-Sunnyvale-Santa Clara, CA</fullName>
+        <default>false</default>
+        <label>San Jose-Sunnyvale-Santa Clara, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>San Jose-Sunnyvale-Santa Clara, CA Metro Area</fullName>
+        <default>false</default>
+        <label>San Jose-Sunnyvale-Santa Clara, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>San Juan-Carolina-Caguas, PR</fullName>
+        <default>false</default>
+        <label>San Juan-Carolina-Caguas, PR</label>
+    </customValue>
+    <customValue>
+        <fullName>San Luis Obispo-Paso Robles-Arroyo Grande, CA</fullName>
+        <default>false</default>
+        <label>San Luis Obispo-Paso Robles-Arroyo Grande, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Santa Cruz-Watsonville, CA</fullName>
+        <default>false</default>
+        <label>Santa Cruz-Watsonville, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Santa Cruz-Watsonville, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Santa Cruz-Watsonville, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Santa Fe, NM</fullName>
+        <default>false</default>
+        <label>Santa Fe, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Santa Maria-Santa Barbara, CA</fullName>
+        <default>false</default>
+        <label>Santa Maria-Santa Barbara, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Santa Rosa, CA</fullName>
+        <default>false</default>
+        <label>Santa Rosa, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Santa Rosa-Petaluma, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Santa Rosa-Petaluma, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Sault Ste. Marie, MI</fullName>
+        <default>false</default>
+        <label>Sault Ste. Marie, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Savannah, GA</fullName>
+        <default>false</default>
+        <label>Savannah, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Scottsbluff, NE</fullName>
+        <default>false</default>
+        <label>Scottsbluff, NE</label>
+    </customValue>
+    <customValue>
+        <fullName>Scranton--Wilkes-Barre, PA Metro Area</fullName>
+        <default>false</default>
+        <label>Scranton--Wilkes-Barre, PA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Scranton--Wilkes-Barre--Hazleton, PA</fullName>
+        <default>false</default>
+        <label>Scranton--Wilkes-Barre--Hazleton, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Seattle-Tacoma-Bellevue, WA</fullName>
+        <default>false</default>
+        <label>Seattle-Tacoma-Bellevue, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Seattle-Tacoma-Bellevue, WA Metro Area</fullName>
+        <default>false</default>
+        <label>Seattle-Tacoma-Bellevue, WA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Sebastian-Vero Beach, FL</fullName>
+        <default>false</default>
+        <label>Sebastian-Vero Beach, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Sebastian-Vero Beach-West Vero Corridor, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Sebastian-Vero Beach-West Vero Corridor, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Sebring, FL</fullName>
+        <default>false</default>
+        <label>Sebring, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Selma, AL</fullName>
+        <default>false</default>
+        <label>Selma, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Seneca, SC</fullName>
+        <default>false</default>
+        <label>Seneca, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Seneca Falls, NY</fullName>
+        <default>false</default>
+        <label>Seneca Falls, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Sevierville, TN</fullName>
+        <default>false</default>
+        <label>Sevierville, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Shawano, WI</fullName>
+        <default>false</default>
+        <label>Shawano, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Sheboygan, WI</fullName>
+        <default>false</default>
+        <label>Sheboygan, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Sheboygan, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Sheboygan, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Shelby, NC</fullName>
+        <default>false</default>
+        <label>Shelby, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Shelton, WA</fullName>
+        <default>false</default>
+        <label>Shelton, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Sheridan, WY</fullName>
+        <default>false</default>
+        <label>Sheridan, WY</label>
+    </customValue>
+    <customValue>
+        <fullName>Sherman-Denison, TX</fullName>
+        <default>false</default>
+        <label>Sherman-Denison, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Show Low, AZ</fullName>
+        <default>false</default>
+        <label>Show Low, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Shreveport-Bossier City, LA</fullName>
+        <default>false</default>
+        <label>Shreveport-Bossier City, LA</label>
+    </customValue>
+    <customValue>
+        <fullName>Shreveport-Bossier City, LA Metro Area</fullName>
+        <default>false</default>
+        <label>Shreveport-Bossier City, LA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Sidney, OH</fullName>
+        <default>false</default>
+        <label>Sidney, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Sierra Vista-Douglas, AZ</fullName>
+        <default>false</default>
+        <label>Sierra Vista-Douglas, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Silver City, NM</fullName>
+        <default>false</default>
+        <label>Silver City, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Sioux City, IA-NE-SD</fullName>
+        <default>false</default>
+        <label>Sioux City, IA-NE-SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Sioux Falls, SD</fullName>
+        <default>false</default>
+        <label>Sioux Falls, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Sioux Falls, SD-MN Metro Area</fullName>
+        <default>false</default>
+        <label>Sioux Falls, SD-MN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Slidell-Mandeville-Covington, LA Metro Area</fullName>
+        <default>false</default>
+        <label>Slidell-Mandeville-Covington, LA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Somerset, KY</fullName>
+        <default>false</default>
+        <label>Somerset, KY</label>
+    </customValue>
+    <customValue>
+        <fullName>Sonora, CA</fullName>
+        <default>false</default>
+        <label>Sonora, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>South Bend-Mishawaka, IN-MI</fullName>
+        <default>false</default>
+        <label>South Bend-Mishawaka, IN-MI</label>
+    </customValue>
+    <customValue>
+        <fullName>South Bend-Mishawaka, IN-MI Metro Area</fullName>
+        <default>false</default>
+        <label>South Bend-Mishawaka, IN-MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Spartanburg, SC</fullName>
+        <default>false</default>
+        <label>Spartanburg, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Spearfish, SD</fullName>
+        <default>false</default>
+        <label>Spearfish, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Spencer, IA</fullName>
+        <default>false</default>
+        <label>Spencer, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Spirit Lake, IA</fullName>
+        <default>false</default>
+        <label>Spirit Lake, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Spokane-Spokane Valley, WA</fullName>
+        <default>false</default>
+        <label>Spokane-Spokane Valley, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Spokane-Spokane Valley, WA Metro Area</fullName>
+        <default>false</default>
+        <label>Spokane-Spokane Valley, WA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Springfield, IL</fullName>
+        <default>false</default>
+        <label>Springfield, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Springfield, IL Metro Area</fullName>
+        <default>false</default>
+        <label>Springfield, IL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Springfield, MA</fullName>
+        <default>false</default>
+        <label>Springfield, MA</label>
+    </customValue>
+    <customValue>
+        <fullName>Springfield, MO</fullName>
+        <default>false</default>
+        <label>Springfield, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Springfield, MO Metro Area</fullName>
+        <default>false</default>
+        <label>Springfield, MO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Springfield, OH</fullName>
+        <default>false</default>
+        <label>Springfield, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Cloud, MN</fullName>
+        <default>false</default>
+        <label>St. Cloud, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Cloud, MN Metro Area</fullName>
+        <default>false</default>
+        <label>St. Cloud, MN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>St. George, UT</fullName>
+        <default>false</default>
+        <label>St. George, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Joseph, MO-KS</fullName>
+        <default>false</default>
+        <label>St. Joseph, MO-KS</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Joseph, MO-KS Metro Area</fullName>
+        <default>false</default>
+        <label>St. Joseph, MO-KS Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Louis, MO-IL</fullName>
+        <default>false</default>
+        <label>St. Louis, MO-IL</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Louis, MO-IL Metro Area</fullName>
+        <default>false</default>
+        <label>St. Louis, MO-IL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Marys, GA</fullName>
+        <default>false</default>
+        <label>St. Marys, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Starkville, MS</fullName>
+        <default>false</default>
+        <label>Starkville, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>State College, PA</fullName>
+        <default>false</default>
+        <label>State College, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Statesboro, GA</fullName>
+        <default>false</default>
+        <label>Statesboro, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Staunton-Waynesboro, VA</fullName>
+        <default>false</default>
+        <label>Staunton-Waynesboro, VA</label>
+    </customValue>
+    <customValue>
+        <fullName>Steamboat Springs, CO</fullName>
+        <default>false</default>
+        <label>Steamboat Springs, CO</label>
+    </customValue>
+    <customValue>
+        <fullName>Sterling, IL</fullName>
+        <default>false</default>
+        <label>Sterling, IL</label>
+    </customValue>
+    <customValue>
+        <fullName>Stevens Point, WI</fullName>
+        <default>false</default>
+        <label>Stevens Point, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Stillwater, OK</fullName>
+        <default>false</default>
+        <label>Stillwater, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Stockton-Lodi, CA</fullName>
+        <default>false</default>
+        <label>Stockton-Lodi, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Stockton-Lodi, CA Metro Area</fullName>
+        <default>false</default>
+        <label>Stockton-Lodi, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Storm Lake, IA</fullName>
+        <default>false</default>
+        <label>Storm Lake, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Summit Park, UT</fullName>
+        <default>false</default>
+        <label>Summit Park, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>Sumter, SC</fullName>
+        <default>false</default>
+        <label>Sumter, SC</label>
+    </customValue>
+    <customValue>
+        <fullName>Sunbury, PA</fullName>
+        <default>false</default>
+        <label>Sunbury, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Syracuse, NY</fullName>
+        <default>false</default>
+        <label>Syracuse, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Talladega-Sylacauga, AL</fullName>
+        <default>false</default>
+        <label>Talladega-Sylacauga, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Tallahassee, FL</fullName>
+        <default>false</default>
+        <label>Tallahassee, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Tampa-St. Petersburg-Clearwater, FL</fullName>
+        <default>false</default>
+        <label>Tampa-St. Petersburg-Clearwater, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Tampa-St. Petersburg-Clearwater, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Tampa-St. Petersburg-Clearwater, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Taos, NM</fullName>
+        <default>false</default>
+        <label>Taos, NM</label>
+    </customValue>
+    <customValue>
+        <fullName>Terre Haute, IN</fullName>
+        <default>false</default>
+        <label>Terre Haute, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Texarkana, TX-AR</fullName>
+        <default>false</default>
+        <label>Texarkana, TX-AR</label>
+    </customValue>
+    <customValue>
+        <fullName>The Dalles, OR</fullName>
+        <default>false</default>
+        <label>The Dalles, OR</label>
+    </customValue>
+    <customValue>
+        <fullName>The Villages, FL</fullName>
+        <default>false</default>
+        <label>The Villages, FL</label>
+    </customValue>
+    <customValue>
+        <fullName>Tifton, GA</fullName>
+        <default>false</default>
+        <label>Tifton, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Toccoa, GA</fullName>
+        <default>false</default>
+        <label>Toccoa, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Toledo, OH</fullName>
+        <default>false</default>
+        <label>Toledo, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Toledo, OH Metro Area</fullName>
+        <default>false</default>
+        <label>Toledo, OH Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Topeka, KS</fullName>
+        <default>false</default>
+        <label>Topeka, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Torrington, CT</fullName>
+        <default>false</default>
+        <label>Torrington, CT</label>
+    </customValue>
+    <customValue>
+        <fullName>Traverse City, MI</fullName>
+        <default>false</default>
+        <label>Traverse City, MI</label>
+    </customValue>
+    <customValue>
+        <fullName>Traverse City, MI Metro Area</fullName>
+        <default>false</default>
+        <label>Traverse City, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Trenton, NJ</fullName>
+        <default>false</default>
+        <label>Trenton, NJ</label>
+    </customValue>
+    <customValue>
+        <fullName>Truckee-Grass Valley, CA</fullName>
+        <default>false</default>
+        <label>Truckee-Grass Valley, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Tucson, AZ</fullName>
+        <default>false</default>
+        <label>Tucson, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Tucson, AZ Metro Area</fullName>
+        <default>false</default>
+        <label>Tucson, AZ Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Tullahoma-Manchester, TN</fullName>
+        <default>false</default>
+        <label>Tullahoma-Manchester, TN</label>
+    </customValue>
+    <customValue>
+        <fullName>Tulsa, OK</fullName>
+        <default>false</default>
+        <label>Tulsa, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Tulsa, OK Metro Area</fullName>
+        <default>false</default>
+        <label>Tulsa, OK Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Tuscaloosa, AL</fullName>
+        <default>false</default>
+        <label>Tuscaloosa, AL</label>
+    </customValue>
+    <customValue>
+        <fullName>Twin Falls, ID</fullName>
+        <default>false</default>
+        <label>Twin Falls, ID</label>
+    </customValue>
+    <customValue>
+        <fullName>Tyler, TX</fullName>
+        <default>false</default>
+        <label>Tyler, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Tyler, TX Metro Area</fullName>
+        <default>false</default>
+        <label>Tyler, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Ukiah, CA</fullName>
+        <default>false</default>
+        <label>Ukiah, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Urbana, OH</fullName>
+        <default>false</default>
+        <label>Urbana, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Urban Honolulu, HI</fullName>
+        <default>false</default>
+        <label>Urban Honolulu, HI</label>
+    </customValue>
+    <customValue>
+        <fullName>Urban Honolulu, HI Metro Area</fullName>
+        <default>false</default>
+        <label>Urban Honolulu, HI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Utica-Rome, NY</fullName>
+        <default>false</default>
+        <label>Utica-Rome, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Valdosta, GA Metro Area</fullName>
+        <default>false</default>
+        <label>Valdosta, GA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Vallejo-Fairfield, CA</fullName>
+        <default>false</default>
+        <label>Vallejo-Fairfield, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Vermillion, SD</fullName>
+        <default>false</default>
+        <label>Vermillion, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Vernal, UT</fullName>
+        <default>false</default>
+        <label>Vernal, UT</label>
+    </customValue>
+    <customValue>
+        <fullName>Vicksburg, MS</fullName>
+        <default>false</default>
+        <label>Vicksburg, MS</label>
+    </customValue>
+    <customValue>
+        <fullName>Victoria, TX</fullName>
+        <default>false</default>
+        <label>Victoria, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Vincennes, IN</fullName>
+        <default>false</default>
+        <label>Vincennes, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Vineland-Bridgeton, NJ</fullName>
+        <default>false</default>
+        <label>Vineland-Bridgeton, NJ</label>
+    </customValue>
+    <customValue>
+        <fullName>Virginia Beach-Chesapeake-Norfolk, VA-NC Metro Area</fullName>
+        <default>false</default>
+        <label>Virginia Beach-Chesapeake-Norfolk, VA-NC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Virginia Beach-Norfolk-Newport News, VA-NC</fullName>
+        <default>false</default>
+        <label>Virginia Beach-Norfolk-Newport News, VA-NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Visalia-Porterville, CA</fullName>
+        <default>false</default>
+        <label>Visalia-Porterville, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Waco, TX</fullName>
+        <default>false</default>
+        <label>Waco, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Wahpeton, ND-MN</fullName>
+        <default>false</default>
+        <label>Wahpeton, ND-MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Walla Walla, WA</fullName>
+        <default>false</default>
+        <label>Walla Walla, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Warner Robins, GA</fullName>
+        <default>false</default>
+        <label>Warner Robins, GA</label>
+    </customValue>
+    <customValue>
+        <fullName>Warrensburg, MO</fullName>
+        <default>false</default>
+        <label>Warrensburg, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Warsaw, IN</fullName>
+        <default>false</default>
+        <label>Warsaw, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Washington, IN</fullName>
+        <default>false</default>
+        <label>Washington, IN</label>
+    </customValue>
+    <customValue>
+        <fullName>Washington-Arlington-Alexandria, DC-VA-MD-WV</fullName>
+        <default>false</default>
+        <label>Washington-Arlington-Alexandria, DC-VA-MD-WV</label>
+    </customValue>
+    <customValue>
+        <fullName>Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area</fullName>
+        <default>false</default>
+        <label>Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Waterbury-Shelton, CT Metro Area</fullName>
+        <default>false</default>
+        <label>Waterbury-Shelton, CT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Waterloo-Cedar Falls, IA</fullName>
+        <default>false</default>
+        <label>Waterloo-Cedar Falls, IA</label>
+    </customValue>
+    <customValue>
+        <fullName>Waterloo-Cedar Falls, IA Metro Area</fullName>
+        <default>false</default>
+        <label>Waterloo-Cedar Falls, IA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Watertown, SD</fullName>
+        <default>false</default>
+        <label>Watertown, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>Watertown-Fort Atkinson, WI</fullName>
+        <default>false</default>
+        <label>Watertown-Fort Atkinson, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Watertown-Fort Drum, NY</fullName>
+        <default>false</default>
+        <label>Watertown-Fort Drum, NY</label>
+    </customValue>
+    <customValue>
+        <fullName>Wausau, WI</fullName>
+        <default>false</default>
+        <label>Wausau, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Wausau, WI Metro Area</fullName>
+        <default>false</default>
+        <label>Wausau, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Weatherford, OK</fullName>
+        <default>false</default>
+        <label>Weatherford, OK</label>
+    </customValue>
+    <customValue>
+        <fullName>Weirton-Steubenville, WV-OH</fullName>
+        <default>false</default>
+        <label>Weirton-Steubenville, WV-OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Weirton-Steubenville, WV-OH Metro Area</fullName>
+        <default>false</default>
+        <label>Weirton-Steubenville, WV-OH Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Wenatchee, WA</fullName>
+        <default>false</default>
+        <label>Wenatchee, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>West Plains, MO</fullName>
+        <default>false</default>
+        <label>West Plains, MO</label>
+    </customValue>
+    <customValue>
+        <fullName>Wheeling, WV-OH</fullName>
+        <default>false</default>
+        <label>Wheeling, WV-OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Whitewater-Elkhorn, WI</fullName>
+        <default>false</default>
+        <label>Whitewater-Elkhorn, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Wichita, KS</fullName>
+        <default>false</default>
+        <label>Wichita, KS</label>
+    </customValue>
+    <customValue>
+        <fullName>Wichita Falls, TX</fullName>
+        <default>false</default>
+        <label>Wichita Falls, TX</label>
+    </customValue>
+    <customValue>
+        <fullName>Wildwood-The Villages, FL Metro Area</fullName>
+        <default>false</default>
+        <label>Wildwood-The Villages, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Williamsport, PA</fullName>
+        <default>false</default>
+        <label>Williamsport, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Williston, ND</fullName>
+        <default>false</default>
+        <label>Williston, ND</label>
+    </customValue>
+    <customValue>
+        <fullName>Willmar, MN</fullName>
+        <default>false</default>
+        <label>Willmar, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Wilmington, NC</fullName>
+        <default>false</default>
+        <label>Wilmington, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Wilmington, NC Metro Area</fullName>
+        <default>false</default>
+        <label>Wilmington, NC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Wilson, NC</fullName>
+        <default>false</default>
+        <label>Wilson, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Winchester, VA-WV</fullName>
+        <default>false</default>
+        <label>Winchester, VA-WV</label>
+    </customValue>
+    <customValue>
+        <fullName>Winchester, VA-WV Metro Area</fullName>
+        <default>false</default>
+        <label>Winchester, VA-WV Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Winona, MN</fullName>
+        <default>false</default>
+        <label>Winona, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Winston-Salem, NC</fullName>
+        <default>false</default>
+        <label>Winston-Salem, NC</label>
+    </customValue>
+    <customValue>
+        <fullName>Winston-Salem, NC Metro Area</fullName>
+        <default>false</default>
+        <label>Winston-Salem, NC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Wisconsin Rapids-Marshfield, WI</fullName>
+        <default>false</default>
+        <label>Wisconsin Rapids-Marshfield, WI</label>
+    </customValue>
+    <customValue>
+        <fullName>Wooster, OH</fullName>
+        <default>false</default>
+        <label>Wooster, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Worcester, MA-CT</fullName>
+        <default>false</default>
+        <label>Worcester, MA-CT</label>
+    </customValue>
+    <customValue>
+        <fullName>Worcester, MA Metro Area</fullName>
+        <default>false</default>
+        <label>Worcester, MA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Worthington, MN</fullName>
+        <default>false</default>
+        <label>Worthington, MN</label>
+    </customValue>
+    <customValue>
+        <fullName>Yakima, WA</fullName>
+        <default>false</default>
+        <label>Yakima, WA</label>
+    </customValue>
+    <customValue>
+        <fullName>Yankton, SD</fullName>
+        <default>false</default>
+        <label>Yankton, SD</label>
+    </customValue>
+    <customValue>
+        <fullName>York-Hanover, PA</fullName>
+        <default>false</default>
+        <label>York-Hanover, PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Youngstown-Warren-Boardman, OH-PA</fullName>
+        <default>false</default>
+        <label>Youngstown-Warren-Boardman, OH-PA</label>
+    </customValue>
+    <customValue>
+        <fullName>Yuba City, CA</fullName>
+        <default>false</default>
+        <label>Yuba City, CA</label>
+    </customValue>
+    <customValue>
+        <fullName>Yuma, AZ</fullName>
+        <default>false</default>
+        <label>Yuma, AZ</label>
+    </customValue>
+    <customValue>
+        <fullName>Zanesville, OH</fullName>
+        <default>false</default>
+        <label>Zanesville, OH</label>
+    </customValue>
+    <customValue>
+        <fullName>Des Moines-West Des Moines, IA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Des Moines-West Des Moines, IA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Deltona-Daytona Beach-Ormond Beach, FL Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Deltona-Daytona Beach-Ormond Beach, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Baltimore-Columbia-Towson, MD Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Baltimore-Columbia-Towson, MD Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Boise City, ID Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Boise City, ID Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Cleveland, OH Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cleveland, OH Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Cheyenne, WY Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cheyenne, WY Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Columbus, OH Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Columbus, OH Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Crestview-Fort Walton Beach-Destin, FL Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Crestview-Fort Walton Beach-Destin, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Dayton-Kettering-Beavercreek, OH Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Dayton-Kettering-Beavercreek, OH Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Location 1</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Location 1</label>
+    </customValue>
+    <customValue>
+        <fullName>Baton Rouge, LA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Baton Rouge, LA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Champaign-Urbana, IL Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Champaign-Urbana, IL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Cedar Rapids, IA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cedar Rapids, IA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Buffalo-Cheektowaga, NY Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Buffalo-Cheektowaga, NY Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Bozeman, MT Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Bozeman, MT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Boulder, CO Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Boulder, CO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Bismarck, ND Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Bismarck, ND Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Cincinnati, OH-KY-IN Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cincinnati, OH-KY-IN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Chattanooga, TN-GA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Chattanooga, TN-GA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Bridgeport-Stamford-Danbury, CT Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Bridgeport-Stamford-Danbury, CT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Detroit-Warren-Dearborn, MI Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Detroit-Warren-Dearborn, MI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Charleston-North Charleston, SC Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Charleston-North Charleston, SC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Birmingham, AL Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Birmingham, AL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Billings, MT Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Billings, MT Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Bend, OR Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Bend, OR Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Bellingham, WA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Bellingham, WA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Barnstable Town, MA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Barnstable Town, MA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Bakersfield-Delano, CA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Bakersfield-Delano, CA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Coeur d&apos;Alene, ID Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Coeur d&apos;Alene, ID Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>College Station-Bryan, TX Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>College Station-Bryan, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Corvallis, OR Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Corvallis, OR Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Dubuque, IA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Dubuque, IA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>El Paso, TX Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>El Paso, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Eugene-Springfield, OR Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Eugene-Springfield, OR Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Evansville, IN Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Evansville, IN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Daphne-Fairhope-Foley, AL Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Daphne-Fairhope-Foley, AL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Durham-Chapel Hill, NC Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Durham-Chapel Hill, NC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Fayetteville-Springdale-Rogers, AR Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Fayetteville-Springdale-Rogers, AR Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Ames, IA Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Ames, IA Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Colorado Springs, CO Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Colorado Springs, CO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Minneapolis-St. Paul-Bloomington, MN-WI Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Minneapolis-St. Paul-Bloomington, MN-WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Chicago-Naperville-Elgin, IL-IN Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Chicago-Naperville-Elgin, IL-IN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Denver-Aurora-Centennial, CO Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Denver-Aurora-Centennial, CO Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Cape Coral-Fort Myers, FL Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cape Coral-Fort Myers, FL Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Duluth, MN-WI Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Duluth, MN-WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Dallas-Fort Worth-Arlington, TX Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Dallas-Fort Worth-Arlington, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Charlotte-Concord-Gastonia, NC-SC Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Charlotte-Concord-Gastonia, NC-SC Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Fargo, ND-MN Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Fargo, ND-MN Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Austin-Round Rock-San Marcos, TX Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Austin-Round Rock-San Marcos, TX Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Eau Claire, WI Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Eau Claire, WI Metro Area</label>
+    </customValue>
+    <customValue>
+        <fullName>Boston-Cambridge-Newton, MA-NH Metro Area</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Boston-Cambridge-Newton, MA-NH Metro Area</label>
+    </customValue>
+    <masterLabel>Geo Locations</masterLabel>
+    <sorted>true</sorted>
+</GlobalValueSet>

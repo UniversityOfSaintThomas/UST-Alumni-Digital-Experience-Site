@@ -1,0 +1,118 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Home",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "1440px",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"a18b4127-af46-46bd-8320-b103cedd63a8\",\"columns\":[{\"UUID\":\"4be18969-1559-46de-8a28-87ce85c5b28b\",\"columnName\":\"Column 1\",\"columnKey\":\"42220\",\"columnWidth\":\"6\",\"seedComponents\":[]},{\"UUID\":\"5941aea0-3431-42a7-9bc5-1e2ff5b3e081\",\"columnName\":\"Column 2\",\"columnKey\":\"1b684\",\"columnWidth\":\"6\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "flowName" : "{\"flowName\":\"SF_Alumni_Registration\",\"flowLabel\":\"SF - Alumni Registration\"}"
+              },
+              "definition" : "dxp_flow:flow",
+              "id" : "b6b3f964-1264-4408-9d8e-9b0cc788cb2a",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { },
+                "zoneName" : "sidebar"
+              },
+              "definition" : "c:ustWidgetZone",
+              "id" : "c81ad2c9-fdc0-449a-a6b0-a787b9c38d5e",
+              "type" : "component"
+            } ],
+            "id" : "4be18969-1559-46de-8a28-87ce85c5b28b",
+            "name" : "42220",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : {
+                "zoneName" : "body"
+              },
+              "definition" : "c:ustWidgetZone",
+              "id" : "5f1af345-c6f5-4f65-831b-b93550649e94",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p>Replace this text with content o<span style=\"color: rgb(230, 0, 0);\">f your </span><span style=\"color: rgb(230, 0, 0); background-color: rgb(250, 204, 204);\">own.</span></p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "bb9ccab6-22b4-4d05-b152-eb5e05faa5e8",
+              "type" : "component"
+            } ],
+            "id" : "5941aea0-3431-42a7-9bc5-1e2ff5b3e081",
+            "name" : "1b684",
+            "title" : "Column 2",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "a18b4127-af46-46bd-8320-b103cedd63a8",
+          "type" : "component"
+        } ],
+        "id" : "7af80d88-b8a4-4c06-bb32-fe2f8c4d5f80",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Home",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "03e800ab-91c1-46e5-a6aa-38dd3b71112e",
+          "type" : "component"
+        } ],
+        "id" : "eee0286c-0098-4e82-927a-6c0f53624af0",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "ca8da70c-b9d2-4cc2-987e-2967fdb01c30",
+      "type" : "component"
+    },
+    "contentOperations" : {
+      "operations" : [ {
+        "targetId" : "b6b3f964-1264-4408-9d8e-9b0cc788cb2a",
+        "isHiddenOnOperationSuccess" : false,
+        "isActive" : true,
+        "rule" : {
+          "name" : "1543b809-98b4-431b-bd83-a54240977b99",
+          "description" : "",
+          "criteriaType" : "AllCriteriaMatch",
+          "expressionCriteria" : [ {
+            "resource" : "User.isGuest",
+            "operator" : "Equal",
+            "value" : true,
+            "criterionNumber" : 1
+          } ]
+        }
+      } ]
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "1fxXCJqnEqPDfpRBxuuVDq4HyjzabC",
+    "viewType" : "home"
+  },
+  "urlName" : "home"
+}
